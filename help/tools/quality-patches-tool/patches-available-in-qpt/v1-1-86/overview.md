@@ -4,9 +4,9 @@ description: Esta subsección proporciona una descripción detallada de los prob
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
-source-git-commit: 41f455b05b7afecd8a476188c3b723a8e02235a4
+source-git-commit: b46bc52dc5a1c8ba561b06eec55ef9590fe8e486
 workflow-type: tm+mt
-source-wordcount: '648'
+source-wordcount: '685'
 ht-degree: 0%
 ---
 # Información general: [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -35,6 +35,8 @@ QPT v1.1.86 incluye los siguientes parches:
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**: soluciona el problema en el que un cliente recién registrado que usa la misma dirección para el envío y la facturación en su primer pedido ve esa dirección dos veces en la lista durante su siguiente cierre de compra.
 1. **ACP2E-5254**: soluciona el problema por el que los productos agregados a una lista de solicitudes no aparecen cuando un cliente abre la lista hasta que se borra la caché.
 1. **ACP2E-5268**: corrige el problema en el que se produce un error al crear un producto configurable cuando **[!UICONTROL Enable Frontend Resize]** está establecido en **[!UICONTROL No]**.
+1. **ACP2E-3752**: corrige el problema en el que el procesamiento de importación de productos genera el error `Undefined array key "apply_to"` cuando se crean muchas operaciones de importación de productos.
+1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: corrige el problema en el que los clientes encuentran un error al iniciar sesión mientras los permisos de categoría están habilitados.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: corrige el problema por el que el procesamiento de importación de productos genera el error *Advertencia: clave de matriz indefinida &quot;apply_to&quot;* cuando se crean muchas operaciones de importación de productos.
 1. **ACP2E-5280**: corrige el problema en el que los clientes encuentran un error al iniciar sesión mientras **[!UICONTROL Category Permissions]** está habilitado.
 1. **ACP2E-5295**: corrige el problema en el que la reindexación de precios de productos paralelos falla con el error `Fail in child process` cuando se ejecuta después del indexador **[!UICONTROL Inventory]** en el mismo proceso.
