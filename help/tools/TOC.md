@@ -4,9 +4,9 @@ user-guide-description: Obtenga información sobre las distintas herramientas qu
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 41f455b05b7afecd8a476188c3b723a8e02235a4
+source-git-commit: 1f388720e86b049a7fc05bfcced965ab74f239d5
 workflow-type: tm+mt
-source-wordcount: '11424'
+source-wordcount: '11453'
 ht-degree: 0%
 ---
 
@@ -1100,10 +1100,12 @@ ht-degree: 0%
       - [ACP2E-4741: Guardar un producto enlazado oculta otro producto de la tienda con stock personalizado](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - Versión 1.1.85 {#v1-1-85}
       - [Información general:  [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5077: Consultas simultáneas de customerCart GraphQL o solicitudes POST /V1/carts/mine REST crear carros activos duplicados](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
       - [ACP2E-3991: La dirección IP del cliente no está determinada correctamente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)
       - [ACP2E-4929: Las etiquetas de atributo de la página Comparar productos muestran traducciones de una vista de tienda diferente en lugar de la actual](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - Versión 1.1.86 {#v1-1-86}
       - [Información general:  [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5280: Los clientes encuentran un error al iniciar sesión mientras los permisos de categoría están activados](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
       - [ACP2E-5248: Usuarios administradores sin permiso de **[!UICONTROL Edit Product Status]** ven error de obsolescencia en la página **[!UICONTROL Add Product]** en PHP 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)
       - [ACP2E-5425: Los clientes reciben correos electrónicos de confirmación de pedido duplicados para el mismo pedido](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)
       - [ACP2E-5071: El mensaje de no disponibilidad de stock no siempre se muestra en la página del producto cuando el carro de compras contiene la cantidad disponible completa](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071.md)
