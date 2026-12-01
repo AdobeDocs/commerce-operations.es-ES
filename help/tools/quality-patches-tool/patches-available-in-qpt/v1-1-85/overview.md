@@ -49,9 +49,9 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a4dbf587e98e2f2f4a1dcc28e3f1ae11d4ed3f7c
+source-git-commit: 73b960d8735c3bfc493bbafc77f0d5857ee047b2
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '359'
 ht-degree: 0%
 ---
 
@@ -67,9 +67,9 @@ QPT v1.1.85 incluye los siguientes parches:
 1. **ACP2E-5088**: corrige el problema en el que se borra el carro de compras persistente de un cliente cuando caduca su sesión.
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: corrige el problema donde la dirección IP del cliente no se determina correctamente.
 1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**: corrige el problema en el que la página Perfil de la compañía y la página Editar cliente de administrador muestran un error cuando una dirección de la compañía guardada sin una región más adelante tiene una región agregada a su país.
-1. **ACP2E-5124**: corrige el problema por el que el botón **[!UICONTROL Import]** permanece disponible en los resultados de validación después de que la validación falle cuando **[!UICONTROL Validation Strategy]** está establecido en **[!UICONTROL Stop on Error]**.
-1. **AC-17456**: corrige el problema en el cual al editar el ámbito **[!UICONTROL Global]** en la página **[!UICONTROL Design Configuration]** en el Panel de administración se devuelve un error *HTTP 500* en PHP 8.4 y 8.5.
-1. **ACP2E-5212**: corrige el problema en el que **[!UICONTROL Quick Order]** acepta archivos que no son CSV y que tienen el nombre de una extensión `.csv`.
+1. **[ACP2E-5124](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)**: corrige el problema por el que el botón **[!UICONTROL Import]** permanece disponible en los resultados de validación después de que la validación falle cuando **[!UICONTROL Validation Strategy]** está establecido en **[!UICONTROL Stop on Error]**.
+1. **[AC-17456](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)**: corrige el problema por el cual al editar el ámbito global en la página Configuración de diseño del Panel de administración, se devuelve un error HTTP 500 en PHP 8.4 y 8.5.
+1. **[ACP2E-5212](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)**: corrige el problema en el que **[!UICONTROL Quick Order]** acepta archivos que no son CSV y que tienen el nombre de una extensión `.csv`.
 1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**: corrige el problema en el que las búsquedas por palabra clave de varios números de pedidos separados por espacios o por comas en la cuadrícula Pedidos del Panel de administración no devuelven pedidos coincidentes.
 1. **ACP2E-5354**: corrige el problema en el que al actualizar un cliente a través de la API de REST, un cliente asociado a una cuenta de compañía aparece varias veces en la cuadrícula de la administración **[!UICONTROL Customers]**.
 1. **ACP2E-5208**: corrige el problema por el que la sección **[!UICONTROL Requisition List]** se vuelve a cargar en cada navegación de página de Storefront, incluso cuando no se han realizado cambios.
