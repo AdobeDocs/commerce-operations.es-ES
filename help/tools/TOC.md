@@ -4,9 +4,9 @@ user-guide-description: Obtenga información sobre las distintas herramientas qu
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 1f388720e86b049a7fc05bfcced965ab74f239d5
+source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
 workflow-type: tm+mt
-source-wordcount: '11453'
+source-wordcount: '11466'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,7 @@ ht-degree: 0%
       - [ACP2E-4741: Guardar un producto enlazado oculta otro producto de la tienda con stock personalizado](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - Versión 1.1.85 {#v1-1-85}
       - [Información general:  [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5075: Regla de precio de carro basada en categorías sobre descuentos en paquetes de precio dinámico secundarios](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
       - [ACP2E-5077: Consultas simultáneas de customerCart GraphQL o solicitudes POST /V1/carts/mine REST crear carros activos duplicados](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
       - [ACP2E-3991: La dirección IP del cliente no está determinada correctamente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)
       - [ACP2E-4929: Las etiquetas de atributo de la página Comparar productos muestran traducciones de una vista de tienda diferente en lugar de la actual](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
