@@ -4,9 +4,9 @@ user-guide-description: Obtenga información sobre las distintas herramientas qu
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
+source-git-commit: 73b960d8735c3bfc493bbafc77f0d5857ee047b2
 workflow-type: tm+mt
-source-wordcount: '11466'
+source-wordcount: '11543'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,11 @@ ht-degree: 0%
       - [ACP2E-4741: Guardar un producto enlazado oculta otro producto de la tienda con stock personalizado](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - Versión 1.1.85 {#v1-1-85}
       - [Información general:  [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5124: Botón de importación disponible en los resultados de validación tras la validación fallida cuando la estrategia de validación es Detener si hay error](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
+      - [AC-17456: Error HTTP 500 al editar el ámbito global en la página Configuración de diseño en PHP 8.4 y 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
+      - [ACP2E-5212: Quick Order acepta archivos no CSV con la extensión .csv](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)
+      - [ACP2E-5300: La búsqueda de palabras clave de cuadrícula de pedidos del Panel de administración no devuelve resultados para varios números de pedido](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
+      - [ACP2E-5092: La dirección de la compañía sin región provoca un error después de añadir la región del país](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)
       - [ACP2E-5075: Regla de precio de carro basada en categorías sobre descuentos en paquetes de precio dinámico secundarios](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
       - [ACP2E-5077: Consultas simultáneas de customerCart GraphQL o solicitudes POST /V1/carts/mine REST crear carros activos duplicados](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
       - [ACP2E-3991: La dirección IP del cliente no está determinada correctamente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)

@@ -1,24 +1,21 @@
 ---
-title: 'ACSD-64111: corrige el error *InvalidArgumentException: la clase no existe* al establecer condiciones anidadas para un componente de producto en  [!DNL Page Builder]'
+title: 'ACSD-64111: corrige el error *InvalidArgumentException: la clase no existe* al establecer condiciones anidadas para un componente de producto en [!DNL Page Builder]'
 description: Aplique el parche ACSD-64111 para solucionar el problema de Adobe Commerce donde, al agregar una combinación de condiciones a una condición de widget de productos en Page Builder, se produce una excepción InvalidArgumentException porque la clase no existe en vendor/magento/module-rule/Model/ConditionFactory.php.
 feature: Products, Page Builder
 role: Admin, Developer
 exl-id: dc39c65b-fb78-4105-b0e8-92a78b49adaf
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+source-git-commit: 4e4eca3fd920327645823f94f8ab072a7599e9ab
 workflow-type: tm+mt
-source-wordcount: '406'
+source-wordcount: '398'
 ht-degree: 0%
-
 ---
-
 # ACSD-64111: corrige el error *InvalidArgumentException: la clase no existe* al establecer condiciones anidadas para un componente de producto en [!DNL Page Builder]
 
 La revisión ACSD-64111 corrige el problema donde *InvalidArgumentException: la clase no existe* se produce un error en `vendor/magento/module-rule/Model/ConditionFactory.php:50` al establecer condiciones anidadas para un componente de producto en [!DNL Page Builder]. Esta revisión está disponible cuando está instalado [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.60. El ID del parche es ACSD-64111. Tenga en cuenta que el problema está programado para solucionarse en Adobe Commerce 2.4.8.
 
 ## Productos y versiones afectados
 
-**El parche se ha creado para la versión de Adobe Commerce:**
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.6-p8
 
