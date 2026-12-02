@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
+source-git-commit: 9c355c2f4db63865cdba7fe5a65257456598a2f4
 workflow-type: tm+mt
-source-wordcount: '296'
+source-wordcount: '347'
 ht-degree: 0%
 ---
 
@@ -56,6 +56,8 @@ Esta subsección proporciona una descripción detallada de los problemas corregi
 
 QPT v1.1.85 incluye los siguientes parches:
 
+1. **[ACP2E-5354](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)**: corrige el problema en el que al actualizar un cliente a través de la API de REST, un cliente asociado a una cuenta de compañía aparece varias veces en la cuadrícula Clientes administradores.
+1. **ACP2E-5208**: corrige el problema por el que la sección **[!UICONTROL Requisition List]** se vuelve a cargar en cada navegación de página de Storefront, incluso cuando no se han realizado cambios.
 1. **[ACP2E-5075](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)**: corrige el problema en el que una regla de precio de carro de compras de cantidad fija con una condición de categoría aplicaba incorrectamente un descuento a todos los elementos secundarios de un paquete de precio dinámico cuando la regla coincidía únicamente con el producto principal del paquete.
 1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**: corrige el problema por el que las etiquetas de atributo de la página **[!UICONTROL Compare Products]** muestran traducciones desde una vista de tienda diferente en lugar de la vista de tienda actual.
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**: corrige el problema en el cual `customerCart` consultas de GraphQL simultáneas o `POST /V1/carts/mine` solicitudes de REST crean carros activos duplicados para clientes que aún no tienen un carro de compras activo.
