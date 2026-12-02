@@ -46,7 +46,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a1a7812dc03a66d401e0fc23923bcf055cf70586
+source-git-commit: c5a467bfad3f5eb4e05cfbeb2a8f311e76675cca
 workflow-type: tm+mt
 source-wordcount: '655'
 ht-degree: 0%
@@ -72,7 +72,7 @@ QPT v1.1.86 incluye los siguientes parches:
 1. **[ACP2E-5185](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)**: soluciona el problema por el que al mover una categoría en el árbol de categorías se muestra el error &quot;Hubo un error de movimiento de categoría&quot; o se tarda varios minutos en completarse cuando el almacén tiene muchas reescrituras de URL.
 1. **[ACP2E-4191](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4191.md)**: corrige el problema en el cual ciertas solicitudes de API de REST entran en un bucle infinito cuando la caché de atributos y tipos de EAV está deshabilitada.
 1. **[ACP2E-4973](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4973.md)**: corrige el problema en el cual cambiar de **[!UICONTROL In-Store Delivery]** a otro método de entrega no borra la dirección de almacén asociada del carro de compras.
-1. **ACP2E-5221**: corrige el problema en el que el indizador **[!UICONTROL Catalog Product Permissions]** tarda mucho más cuando **[!UICONTROL Quick Order]** está habilitado en instalaciones con muchos almacenes y grupos de clientes.
+1. **[ACP2E-5221](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)**: corrige el problema en el que el indizador **[!UICONTROL Catalog Product Permissions]** tarda mucho más cuando **[!UICONTROL Quick Order]** está habilitado en instalaciones con muchos almacenes y grupos de clientes.
 1. **[ACP2E-5248](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)**: corrige el problema en el que los usuarios administradores sin el permiso **[!UICONTROL Edit Product Status]** ven el error de obsolescencia *null as array offset* al abrir la página **[!UICONTROL Add Product]** en PHP 8.5.
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**: soluciona el problema en el que un cliente recién registrado que usa la misma dirección para el envío y la facturación en su primer pedido ve esa dirección dos veces en la lista durante su siguiente cierre de compra.
 1. **ACP2E-5254**: soluciona el problema en el que los productos agregados a una lista de solicitudes no aparecen cuando un cliente abre la lista hasta que se borra la caché.
