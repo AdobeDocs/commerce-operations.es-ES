@@ -4,9 +4,9 @@ user-guide-description: Obtenga información sobre las distintas herramientas qu
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 5175e06accb03cbc3c2eaab1d0e349406519379f
+source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
 workflow-type: tm+mt
-source-wordcount: '11619'
+source-wordcount: '11666'
 ht-degree: 0%
 ---
 
@@ -1114,6 +1114,9 @@ ht-degree: 0%
       - [ACP2E-4929: Las etiquetas de atributo de la página Comparar productos muestran traducciones de una vista de tienda diferente en lugar de la actual](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - Versión 1.1.86 {#v1-1-86}
       - [Información general:  [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5254: Los productos añadidos a la lista de solicitudes no aparecen cuando el cliente abre la lista hasta que se borra la caché](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
+      - [ACP2E-5094: Las cargas de página son más lentas cuando se establece la variable de entorno MAGENTO_DC_*](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
+      - [ACP2E-5221: El indexador de permisos de productos de catálogo tarda más cuando el pedido rápido está activado en instalaciones con muchas tiendas y grupos de clientes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
       - [ACP2E-5185: El desplazamiento de una categoría en el árbol de categorías muestra un error o tarda varios minutos cuando el almacén tiene muchas reescrituras de URL](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
       - [ACP2E-5146: El usuario administrador restringido a sitios web específicos no puede eliminar clientes cuando el cliente tiene el mismo ID](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
       - [ACP2E-5280: Los clientes encuentran un error al iniciar sesión mientras los permisos de categoría están activados](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
