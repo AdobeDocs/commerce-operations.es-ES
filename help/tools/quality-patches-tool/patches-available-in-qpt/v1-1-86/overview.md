@@ -46,9 +46,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6b09a8b5a2eef10561a73804371faf8bf2aa1c56
+source-git-commit: a1a7812dc03a66d401e0fc23923bcf055cf70586
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '655'
 ht-degree: 0%
 ---
 # Información general: [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -63,13 +63,13 @@ QPT v1.1.86 incluye los siguientes parches:
 1. **[ACP2E-5050](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)**: soluciona el problema por el cual al ver o guardar una RMA en el administrador no se muestra el número de RMA en el informe **[!UICONTROL Action Logs]**.
 1. **ACP2E-5057**: corrige el problema en el que [!DNL GraphQL] consultas de productos de paquetes devuelven precios de opciones de paquetes globales en lugar de precios específicos de sitios web cuando **[!UICONTROL Catalog Price Scope]** está establecido en **[!UICONTROL Website]**.
 1. **[ACP2E-5071](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071.md)**: corrige el problema en el que el mensaje de no disponibilidad de existencias no siempre se muestra en la página del producto cuando el carro de compras ya contiene la cantidad disponible completa.
-1. **[ACP2E-5061](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5061.md)**: corrige el problema en el que una regla de comercialización de categoría no puede combinar condiciones AND con una condición que coincida con cualquiera de varios valores.
 1. **ACP2E-5094**: corrige el problema por el que las cargas de página son considerablemente más lentas cuando se establece una variable de entorno `MAGENTO_DC_*`.
+1. **[ACP2E-5061](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5061.md)**: corrige el problema en el que una regla de comercialización de categoría no puede combinar condiciones AND con una condición que coincida con cualquiera de varios valores.
 1. **[ACP2E-5134](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5134.md)**: corrige el problema que causa que al eliminar un producto incluido en un paquete del catálogo compartido de una compañía, se deje el producto del paquete en el carro de compras y se produzca un error en el carro y durante el cierre de compra.
 1. **[ACP2E-5118](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5118.md)**: corrige el problema en el que la vista previa de [!DNL Page Builder] no se procesa cuando la caché de **[!UICONTROL Translations]** está deshabilitada.
-1. **ACP2E-5146**: corrige el problema en el cual un usuario administrador restringido a sitios web específicos no puede eliminar clientes cuando un cliente en otro sitio web tiene el mismo ID que el usuario administrador.
+1. **[ACP2E-5146](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)**: corrige el problema en el cual un usuario administrador restringido a sitios web específicos no puede eliminar clientes cuando un cliente en otro sitio web tiene el mismo ID que el usuario administrador.
 1. **[ACP2E-5176](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5176.md)**: corrige el problema en el cual los eventos de comercio electrónico enviados a Google Analytics 4 a través de Google Tag Manager usan el formato de Universal Analytics y omiten varios eventos de cierre de compra.
-1. **ACP2E-5185**: soluciona el problema por el cual al mover una categoría en el árbol de categorías se muestra el error `There was a category move error` o se tarda varios minutos en completarse cuando el almacén tiene muchas reescrituras de URL.
+1. **[ACP2E-5185](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)**: soluciona el problema por el que al mover una categoría en el árbol de categorías se muestra el error &quot;Hubo un error de movimiento de categoría&quot; o se tarda varios minutos en completarse cuando el almacén tiene muchas reescrituras de URL.
 1. **[ACP2E-4191](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4191.md)**: corrige el problema en el cual ciertas solicitudes de API de REST entran en un bucle infinito cuando la caché de atributos y tipos de EAV está deshabilitada.
 1. **[ACP2E-4973](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4973.md)**: corrige el problema en el cual cambiar de **[!UICONTROL In-Store Delivery]** a otro método de entrega no borra la dirección de almacén asociada del carro de compras.
 1. **ACP2E-5221**: corrige el problema en el que el indizador **[!UICONTROL Catalog Product Permissions]** tarda mucho más cuando **[!UICONTROL Quick Order]** está habilitado en instalaciones con muchos almacenes y grupos de clientes.
