@@ -4,9 +4,9 @@ user-guide-description: Obtenga información sobre las distintas herramientas qu
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: a3e881f9d27e1075d8ed830a6f6164ce34741ad8
 workflow-type: tm+mt
-source-wordcount: '11666'
+source-wordcount: '11684'
 ht-degree: 0%
 ---
 
@@ -55,7 +55,9 @@ ht-degree: 0%
   - [[!DNL Quality Patches Tool]: herramienta de autoservicio para parches de calidad](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
   - [[!DNL Quality Patches Tool]: buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es){target="_blank"}
   - [Uso](quality-patches-tool/usage.md)
-  - [Notas de la versión](quality-patches-tool/release-notes.md)
+  - Notas de la versión de Parches de calidad {#quality-patches-tool-release-notes}
+    - [Notas de la versión de la herramienta Parches de calidad v1.1.0-1.1.X](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+    - [Notas de la versión de la herramienta Parches de calidad v1.0.3-1.0.26](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   - Parches disponibles en la herramienta Parches de calidad {#patches-available-in-qpt}
     - [Información general](quality-patches-tool/patches-available-in-qpt/patches-available-in-qpt-tool-overview.md)
     - Versión 1.1.0 {#v1-1-0}

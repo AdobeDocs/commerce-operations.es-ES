@@ -19,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: a3013213045d429e3534415b035c1967d5f57d72
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '237'
 ht-degree: 0%
 ---
 # [!DNL Quality Patches Tool]: herramienta de autoservicio para parches de calidad
@@ -43,4 +43,6 @@ Una vez instalada la herramienta, puede comprobar si hay parches disponibles y a
 ## Lectura relacionada
 
 * [Parches disponibles en la herramienta Parches de calidad](/help/tools/quality-patches-tool/usage.md)
-* [Notas de la versión de Parches de calidad](/help/tools/quality-patches-tool/release-notes.md)
+* Notas de la versión de Parches de calidad {#quality-patches-tool-release-notes}
+  * [Notas de la versión de Quality Patches Tool v1.0.3-1.0.26](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
+  * [Notas de la versión de la herramienta Parches de calidad v1.1.0-1.1.X](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
