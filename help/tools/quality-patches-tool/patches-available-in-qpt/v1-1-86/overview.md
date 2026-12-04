@@ -18,8 +18,6 @@ feature_v2:
     internal-label: Orders
   - id: 58c984c2-e237-5c50-9718-500e40d1e82c
     internal-label: Merchandising
-  - id: 6388cf7b-8a81-5248-a1e4-7bb57bbe250f
-    internal-label: Install
   - id: 76cfaac4-e563-56dd-8938-708bf8b84956
     internal-label: Attributes
   - id: 8cd50456-5eb0-5364-922a-f14161feb828
@@ -46,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
 workflow-type: tm+mt
-source-wordcount: '657'
+source-wordcount: '660'
 ht-degree: 0%
 ---
 # Información general: [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -61,7 +59,7 @@ QPT v1.1.86 incluye los siguientes parches:
 1. **[ACP2E-5046](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5046.md)**: corrige el problema por el cual al actualizar la página mientras se crea un pedido en el administrador se agrega el mismo SKU varias veces.
 1. **[ACP2E-3094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094.md)**: corrige el problema en el cual ver o editar **[!UICONTROL Category Permissions]** para una categoría con muchos permisos puede hacer que el explorador no responda.
 1. **[ACP2E-5050](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)**: soluciona el problema por el cual al ver o guardar una RMA en el administrador no se muestra el número de RMA en el informe **[!UICONTROL Action Logs]**.
-1. **ACP2E-5057**: corrige el problema en el que [!DNL GraphQL] consultas de productos de paquetes devuelven precios de opciones de paquetes globales en lugar de precios específicos de sitios web cuando **[!UICONTROL Catalog Price Scope]** está establecido en **[!UICONTROL Website]**.
+1. **[ACP2E-5057](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)**: corrige el problema en el que [!DNL GraphQL] consultas de productos de paquetes devuelven precios de opciones de paquetes globales en lugar de precios específicos de sitios web cuando **[!UICONTROL Catalog Price Scope]** está establecido en **[!UICONTROL Website]**.
 1. **[ACP2E-5094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)**: corrige el problema por el que las cargas de página son considerablemente más lentas cuando se establece una variable de entorno `MAGENTO_DC_*`.
 1. **[ACP2E-5071](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071.md)**: corrige el problema en el que el mensaje de no disponibilidad de existencias no siempre se muestra en la página del producto cuando el carro de compras ya contiene la cantidad disponible completa.
 1. **[ACP2E-5061](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5061.md)**: corrige el problema en el que una regla de comercialización de categoría no puede combinar condiciones AND con una condición que coincida con cualquiera de varios valores.
@@ -79,9 +77,9 @@ QPT v1.1.86 incluye los siguientes parches:
 1. **ACP2E-5268**: corrige el problema en el que se produce un error al crear un producto configurable cuando **[!UICONTROL Enable Frontend Resize]** está establecido en **[!UICONTROL No]**.
 1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: corrige el problema en el que los clientes encuentran un error al iniciar sesión mientras los permisos de categoría están habilitados.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: corrige el problema por el que el procesamiento de importación de productos genera el error *Advertencia: clave de matriz indefinida &quot;apply_to&quot;* cuando se crean muchas operaciones de importación de productos.
-1. **ACP2E-5295**: corrige el problema en el que la reindexación de precios de productos paralelos falla con el error `Fail in child process` cuando se ejecuta después del indexador **[!UICONTROL Inventory]** en el mismo proceso.
-1. **ACP2E-5298**: corrige el problema en el cual los usuarios administradores con acceso de solo vista a las reglas de precios del carro de compras pueden generar o eliminar códigos de cupones.
-1. **ACP2E-5333**: corrige el problema que se produce cuando se actualiza un segmento de cliente con una condición **[!UICONTROL Total Number of Orders]** que usa el operador **[!UICONTROL is not]** y un valor de uno o más falla con el error `Unknown operator specified`.
+1. **[ACP2E-5295](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)**: corrige el problema en el que la reindexación de precios de productos paralelos falla con el error `Fail in child process` cuando se ejecuta después del indexador **[!UICONTROL Inventory]** en el mismo proceso.
+1. **[ACP2E-5298](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)**: corrige el problema en el cual los usuarios administradores con acceso de solo vista a las reglas de precios del carro de compras pueden generar o eliminar códigos de cupones.
+1. **[ACP2E-5333](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)**: corrige el problema que se produce cuando se actualiza un segmento de cliente con una condición **[!UICONTROL Total Number of Orders]** que usa el operador **[!UICONTROL is not]** y un valor de uno o más falla con el error *Operador desconocido especificado*.
 1. **[ACP2E-5425](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)**: corrige el problema en el cual los clientes reciben correos electrónicos de confirmación de pedidos duplicados para el mismo pedido.
 
 Utilice el menú de la izquierda para navegar a una página específica del parche.
