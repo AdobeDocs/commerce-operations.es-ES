@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a412d5ee22acbe0333d5f65c3dacac8c2ddb4a62
+source-git-commit: 3d633a3d9e4b54bb03796e3732607abdeaa72304
 workflow-type: tm+mt
-source-wordcount: '660'
+source-wordcount: '658'
 ht-degree: 0%
 ---
 # Información general: [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -74,7 +74,7 @@ QPT v1.1.86 incluye los siguientes parches:
 1. **[ACP2E-5248](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)**: corrige el problema en el que los usuarios administradores sin el permiso **[!UICONTROL Edit Product Status]** ven el error de obsolescencia *null as array offset* al abrir la página **[!UICONTROL Add Product]** en PHP 8.5.
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**: soluciona el problema en el que un cliente recién registrado que usa la misma dirección para el envío y la facturación en su primer pedido ve esa dirección dos veces en la lista durante su siguiente cierre de compra.
 1. **[ACP2E-5268](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268.md)**: corrige el problema en el que se produce un error al crear un producto configurable cuando **[!UICONTROL Enable Frontend Resize]** está establecido en **[!UICONTROL No]**.
-1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: corrige el problema en el que los clientes encuentran un error al iniciar sesión mientras los permisos de categoría están habilitados.
+1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: corrige el problema en el que los clientes encuentran un error al iniciar sesión mientras **[!UICONTROL Category Permissions]** está habilitado.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: corrige el problema por el que el procesamiento de importación de productos genera el error *Advertencia: clave de matriz indefinida &quot;apply_to&quot;* cuando se crean muchas operaciones de importación de productos.
 1. **[ACP2E-5295](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)**: corrige el problema en el que la reindexación de precios de productos paralelos falla con el error `Fail in child process` cuando se ejecuta después del indexador **[!UICONTROL Inventory]** en el mismo proceso.
 1. **[ACP2E-5298](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)**: corrige el problema en el cual los usuarios administradores con acceso de solo vista a las reglas de precios del carro de compras pueden generar o eliminar códigos de cupones.
