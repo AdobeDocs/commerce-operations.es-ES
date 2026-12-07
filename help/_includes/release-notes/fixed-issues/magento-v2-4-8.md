@@ -153,7 +153,7 @@ Después de la instalación de Magento, el estado del indizador debe estar en *L
 
 _AC-11420 - [Contribución de código de GitHub](https://github.com/magento/magento2/commit/71432aeb)_
 
-#### En la instalación existente de Magento, al instalar un módulo de indexador de terceros, establezca los indexadores en actualizar por programación de forma predeterminada.
+#### En la instalación existente de Magento, al instalar un módulo de indexador de terceros, los indexadores se actualizan de forma predeterminada según lo programado.
 
 Todos los indizadores nuevos se encuentran de manera predeterminada en el modo [Actualizar mediante programación]. Anteriormente, el modo predeterminado era [Actualizar al guardar]. Lo mismo ocurre con los indexadores personalizados.
 
@@ -427,7 +427,7 @@ El sistema ahora valida correctamente los datos y oculta el botón &quot;Importa
 
 _AC-11588 - [Contribución de código de GitHub](https://github.com/magento/magento2/commit/0574ac23)_
 
-#### [Error]: Magento 2.4.7 no permite fotos de productos con extensión de archivo de mayúsculas.
+#### [Error]: Magento 2.4.7 no permite fotos de productos con extensión de archivo de letra mayúscula.
 
 El sistema ahora acepta cargas de imágenes de productos con extensiones de archivo en mayúsculas, lo que garantiza un proceso de creación de productos sin problemas. Anteriormente, las cargas de imágenes con extensiones de archivo de mayúsculas se rechazaban, lo que obligaba a los usuarios a cambiar la extensión del archivo a minúsculas.
 
@@ -559,7 +559,7 @@ Anteriormente, el botón Restablecer no funcionaba en la página Agregar/Editar 
 
 _ACP2E-3364 - [Contribución de código de GitHub](https://github.com/magento/magento2/commit/5184c067)_
 
-#### Detección de errores de enrutamiento de URL de administración de Magento y errores CORS
+#### Detección de errores y errores CORS en el enrutamiento de URL de administración de Magento
 
 Después de la corrección, si el dominio de administración personalizado es un subdominio del dominio principal, el administrador solo es accesible desde el subdominio configurado.
 
@@ -793,7 +793,7 @@ El sistema ahora omite correctamente la dirección de envío y el método de env
 
 _AC-11641 - [Problema de GitHub](https://github.com/magento/magento2/issues/32781) - [Contribución de código de GitHub](https://github.com/magento/magento2/pull/32511)_
 
-#### Error de inicio de sesión de Magento 2 dentro del cierre de compra con el cliente existente en el navegador Firefox.
+#### Error de inicio de sesión de Magento 2 dentro del cierre de compra con la consola de cliente existente en el navegador Firefox
 
 El sistema ahora permite a los usuarios iniciar sesión durante el proceso de cierre de compra sin encontrar errores de consola en el navegador Firefox. Anteriormente, si se intentaba iniciar sesión como un cliente existente durante el cierre de compra, se producía un error de consola en Firefox.
 
@@ -1281,9 +1281,9 @@ Ahora, no hay elementos visibles en la lista de deseos si un producto no está d
 
 _ACP2E-3282 - [Contribución de código de GitHub](https://github.com/magento/magento2/commit/5184c067)_
 
-#### Productos relacionados Seleccionar todo/Anular selección de todos los problemas
+#### Productos relacionados Select Todos/Anular selección de todos los problemas
 
-Anteriormente, los botones &quot;Seleccionar todo&quot;/&quot;Anular la selección de todo&quot; de los productos relacionados no funcionaban correctamente si se seleccionaba un producto manualmente. Después de la corrección, estos botones ahora funcionan de forma coherente, incluso después de la selección manual, lo que garantiza que todos los productos estén seleccionados correctamente o no.
+Anteriormente, los botones &quot;Select All&quot;/&quot;Deseleccionar todo&quot; para productos relacionados no funcionaban correctamente si se seleccionaba un producto manualmente. Después de la corrección, estos botones ahora funcionan de forma coherente, incluso después de la selección manual, lo que garantiza que todos los productos estén seleccionados correctamente o no.
 
 _ACP2E-3286 - [Contribución de código de GitHub](https://github.com/magento/magento2/commit/fd5cf3af)_
 
@@ -1819,7 +1819,7 @@ El sistema ahora incluye la extensión FTP como dependencia en el archivo compos
 
 _AC-12857 - [Problema de GitHub](https://github.com/magento/magento2/issues/39083) - [Contribución de código de GitHub](https://github.com/magento/magento2/commit/47b448e2)_
 
-#### [Problema] Corrige las clases incorrectas a las que se hace referencia en los módulos Magento.
+#### [Problema] Corrige clases incorrectas a las que se hace referencia en los módulos de Magento.
 
 El sistema ahora hace referencia correctamente a las clases en los módulos, lo que garantiza un funcionamiento más suave y evita bloqueos debido a clases no existentes. Esto incluye una corrección de errores en los módulos Indexer y CreditMemo, y la implementación de HttpGetActionInterface en la clase PrintAction. Anteriormente, las referencias de clase incorrectas provocaban errores y posibles bloqueos del sistema, y algunas funcionalidades, como el nombre de archivo de los archivos PDF de memo de crédito y la reindexación de existencias, no funcionaban según lo esperado.
 
@@ -1975,7 +1975,7 @@ Anteriormente, en el panel de administración hay muchos errores de JavaScript e
 
 _ACP2E-3375 - [Contribución de código de GitHub](https://github.com/magento/magento2/commit/d75cff27)_
 
-#### [Cloud] Magento: se eliminó el mensaje en cola
+#### [Cloud] Magento: el mensaje en cola se ha eliminado
 
 Los mensajes en cola se están borrando correctamente. Antes de la corrección, dado que se estaba utilizando el sistema de cola SQL, se podían haber eliminado nuevos mensajes si el mensaje de la cola de limpieza se estaba ejecutando al mismo tiempo.
 
@@ -1987,7 +1987,7 @@ El modo LUA está ahora habilitado de forma predeterminada para el recolector de
 
 _ACP2E-3537 - [Contribución de código de GitHub](https://github.com/magento/magento2/commit/a52ff98f)_
 
-#### El valor Magento_DC_INDEXER__USE_APPLICATION_LOCK se omite
+#### El valor MAGENTO_DC_INDEXER__USE_APPLICATION_LOCK se omite
 
 Después de la corrección, una variable ENV establecida en &quot;false&quot; se tratará como bool false, no como cadena &#39;false&#39;.
 
@@ -2872,9 +2872,9 @@ El sistema ahora gestiona correctamente la configuración del host MySQL que inc
 
 _AC-12176 - [Problema de GitHub](https://github.com/magento/magento2/issues/38799) - [Contribución de código de GitHub](https://github.com/magento/magento2/pull/38842)_
 
-#### Compatibilidad con CommandLoaderInterface de Symfony en Magento CLI
+#### Compatibilidad con la interfaz CommandLoaderInterface de Symfony en Magento CLI
 
-Este cambio reduce el tiempo de inicialización de la aplicación CLI de Magento al permitir la inicialización diferida de comandos hasta que se necesitan.
+Este cambio reduce el tiempo de inicialización de la aplicación Magento CLI al permitir la inicialización diferida de comandos hasta que se necesitan.
 
 _AC-13471 - [Problema de GitHub](https://github.com/magento/magento2/issues/29266) - [Contribución de código de GitHub](https://github.com/magento/magento2/pull/29355)_
 
