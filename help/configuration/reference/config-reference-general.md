@@ -30,7 +30,7 @@ ht-degree: 1%
 ---
 # Referencia de rutas de configuración generales y avanzadas
 
-En este tema se enumeran las rutas de configuración generales y avanzadas, y _no_ [valores confidenciales y específicos del sistema](config-reference-sens.md). El comando [`magento app:config:dump` &#x200B;](../cli/export-configuration.md) escribe estos valores en el archivo de configuración compartida, `app/etc/config.php`, que debe estar en el control de código fuente.
+En este tema se enumeran las rutas de configuración generales y avanzadas, y _no_ [valores confidenciales y específicos del sistema](config-reference-sens.md). El comando [`magento app:config:dump` ](../cli/export-configuration.md) escribe estos valores en el archivo de configuración compartida, `app/etc/config.php`, que debe estar en el control de código fuente.
 
 Para anular opcionalmente las opciones de configuración o establecer opciones confidenciales, vea [Usar variables de entorno para anular las opciones de configuración](override-config-settings.md#environment-variables).
 
@@ -282,7 +282,7 @@ Estos valores de configuración están disponibles en el Administrador de **Tien
 | Configuración de exportación | `system/full_page_cache/varnish/export_button_version4` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Días guardados en el registro | `system/bulk/lifetime` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Almacenamiento de medios | `system/media_storage_configuration/media_storage` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
-| Seleccionar base de datos de medios | `system/media_storage_configuration/media_database` (obsoleto en Commerce 2.4.3) | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
+| Select Media Database | `system/media_storage_configuration/media_database` (obsoleto en Commerce 2.4.3) | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Tiempo de actualización del entorno | `system/media_storage_configuration/configuration_update_time` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Guardar archivos, días | `system/magento_scheduled_import_export_log/save_days` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Habilitar limpieza programada del historial de archivos | `system/magento_scheduled_import_export_log/enabled` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
