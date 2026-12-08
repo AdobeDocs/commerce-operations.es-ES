@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 26d4813c28a6b13b1e12d038748c9d22b728bb30
 workflow-type: tm+mt
-source-wordcount: '1223'
+source-wordcount: '1431'
 ht-degree: 0%
 ---
 # [!DNL Commerce Version Tool] solución de problemas
@@ -216,6 +216,24 @@ Si aparece la advertencia &quot;No se encontraron parches&quot;, consulte [no se
 - Compare el resultado con las notas de la versión del parche de seguridad relevantes.
 - Confirme que la base de código inspeccionada coincide con el entorno implementado sobre el que desea informar.
 - Póngase en contacto con el servicio de asistencia de Adobe Commerce si el estado desconocido bloquea la planificación de correcciones.
+
+### Estado de CVE desconocido {#unknown-cve-status}
+
+Si una entrada de Vulnerabilidades y exposiciones comunes (CVE) en `vulnerability_status` tiene el estado `UNKNOWN`, [!DNL CVT] no puede determinar si la instalación está protegida contra esa CVE. Este estado no confirma que falte el parche o que la instalación esté protegida.
+
+El estado de CVE `UNKNOWN` puede ser el resultado de un parche relacionado que la herramienta no puede clasificar, que aparece en `unknown_patches`. El código personalizado puede evitar que las comprobaciones de detección de parches coincidan con el código esperado.
+
+Para investigar:
+
+1. Revise `unknown_patches` e identifique el parche asociado con el CVE mediante el registro de parches.
+1. Compruebe `warnings` si hay problemas de acceso de diferencia de parches o registro antes de investigar las diferencias de código.
+1. Revise los resultados de la ejecución en seco hacia adelante y hacia atrás en `var/log/patch_status.log` para el parche desconocido.
+1. Compare los archivos y las secciones de código que no coinciden con ninguna personalización de la base de código inspeccionada.
+1. Vuelva a ejecutar el informe después de resolver el problema de detección y revise el estado de CVE.
+
+Para ver las advertencias y correcciones de detección de parches, consulte las secciones anteriores sobre parches que faltan o son desconocidos y acceso de diferencia de parches. Si el estado se mantiene `UNKNOWN`, comuníquese con la atención al cliente de Adobe Commerce con los detalles que se enumeran en [Obtención de ayuda](#getting-help).
+
+No suponga que un estado CVE desconocido está relacionado con cada parche del informe. Un parche sin CVE asignado no puede producir un estado CVE `UNKNOWN`, aunque aparezca en `missing_patches`.
 
 ### La salida no se genera
 
