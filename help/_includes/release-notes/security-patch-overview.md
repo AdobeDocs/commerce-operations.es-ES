@@ -1,7 +1,7 @@
 ---
-source-git-commit: 28065887dc2539b1e594792cbbff3bfff146163a
+source-git-commit: 0fa8a885d45d7b1565461de3a74aa619f22fa988
 workflow-type: tm+mt
-source-wordcount: '338'
+source-wordcount: '482'
 ht-degree: 0%
 ---
 # Acerca de los parches de seguridad de Adobe Commerce
@@ -16,13 +16,21 @@ Las versiones de parches de seguridad también pueden incluir cambios relacionad
 
 Cada versión del parche de seguridad se basa en la versión completa anterior del parche. Contiene correcciones de calidad y seguridad de versiones anteriores de parches y correcciones de seguridad creadas entre la versión anterior completa de parches y la versión de parches de seguridad.
 
-
 {{$include /help/_includes/release-notes/extended-support-policy-note.md}}
 
-## Archivo de parche de seguridad aislado
+## Corrección de seguridad crítica aislada
 
-Los archivos de parches de seguridad aislados son archivos de parches independientes no acumulativos que incluyen correcciones solo para una o más vulnerabilidades de seguridad, sin actualizaciones de funciones ni cambios de no seguridad adicionales. Estos parches se lanzan de forma independiente para permitir una corrección más rápida y se incorporan al siguiente parche de seguridad completo. Los detalles sobre las vulnerabilidades se proporcionan en el boletín de seguridad asociado, que vincula a un artículo de Knowledge Base (KB) con instrucciones para aplicar el parche e información adicional.
+Una corrección de seguridad crítica aislada es una corrección dirigida y no acumulativa que contiene una única actualización de seguridad para una vulnerabilidad crítica con una puntuación alta en el Sistema de puntuación de vulnerabilidad común (CVSS). A partir de enero de 2027, Adobe lanzará estas correcciones mensualmente para las líneas de lanzamiento de compatibilidad estándar o extendida, pero solo cuando existan estas vulnerabilidades. Puede utilizarlas cuando no pueda implementar inmediatamente la versión completa de `-pN`. Una corrección soluciona únicamente la vulnerabilidad especificada y no reemplaza la actualización a la última versión acumulativa de `-pN`. Solo se aplica a la versión `-p` inmediatamente anterior para la misma línea de versión.
 
-Para aplicar un archivo de parches de seguridad aislado, los clientes deben estar en la última versión de parches de solo seguridad (la última versión -p) para su línea de versiones admitida, ya que los archivos de parches de seguridad aislados se prueban exclusivamente en esa versión.
+Durante el período transitorio de solo seguridad, Adobe Commerce 2.4.4 y 2.4.5 reciben parches de seguridad aislados en su lugar. Adobe Commerce 2.4.6 recibe versiones de `-pN` solo de seguridad, sin nuevas correcciones de calidad.
+
+## Parche de seguridad aislado
+
+Los parches de seguridad aislados son archivos de parches independientes no acumulativos que incluyen correcciones solo para una o más vulnerabilidades de seguridad, sin ninguna actualización de funciones ni cambio de seguridad adicionales.
+
+
+A partir de enero de 2027, Adobe solo lanzará parches de seguridad aislados para Adobe Commerce 2.4.4 y 2.4.5, una vez que cada línea de versión entre en su [período transitorio de solo seguridad](/help/release/lifecycle-policy.md#security-only-transitional-period). Las líneas de versión de soporte estándar o extendido recibirán, en su lugar, versiones mensuales acumulativas de parches de seguridad. Los detalles sobre las vulnerabilidades se proporcionan en el boletín de seguridad asociado, que vincula a un artículo de Knowledge Base (KB) con instrucciones para aplicar el parche e información adicional.
+
+Para aplicar una revisión de seguridad aislada, los clientes deben estar en la última versión de revisión de seguridad (la última versión `-p`) de su línea de versión, ya que las revisiones de seguridad aisladas se prueban exclusivamente en esa versión.
 
 Consulte [Avisos y boletines de seguridad de Adobe](https://www.adobe.com/trust/security/bulletins-and-advisories.html) para obtener las últimas actualizaciones de seguridad disponibles para Adobe Commerce.
