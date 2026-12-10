@@ -1,5 +1,5 @@
 ---
-source-git-commit: 19c83f6dd3fc05a15ca2df5616cf5fdb70f30266
+source-git-commit: e99aca6f4639719e182f85b24f305cc63441712d
 workflow-type: tm+mt
 source-wordcount: '256'
 ht-degree: 19%
@@ -69,8 +69,8 @@ ht-degree: 19%
           <td>1.0.20+</td>
           <td>1.0.20+</td>
           <td>
-              <a href="https://experienceleague.adobe.com/es/docs/commerce/aem-assets-integration/get-started/configure-commerce">Compositor</a><br/>
-              <a href="https://experienceleague.adobe.com/es/docs/commerce/aem-assets-integration/release-notes">Notas de la versión</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce/aem-assets-integration/get-started/configure-commerce">Compositor</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce/aem-assets-integration/release-notes">Notas de la versión</a><br/>
           </td>
       </tr>
       <tr>
@@ -83,7 +83,7 @@ ht-degree: 19%
           <td>1.0.0+</td>
           <td>
               <a href="https://commercemarketplace.adobe.com/magento-audiences.html">Mercado</a><br/>
-              <a href="https://experienceleague.adobe.com/es/docs/commerce-admin/customers/audience-activation#release-notes">Notas de la versión</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/customers/audience-activation#release-notes">Notas de la versión</a><br/>
           </td>
       </tr>
       <tr>
@@ -95,21 +95,21 @@ ht-degree: 19%
           <td>1.3.4</td>
           <td>1.3.3</td>
           <td>
-              <a href="https://experienceleague.adobe.com/es/docs/commerce-admin/b2b/install">Compositor</a><br/>
-              <a href="https://experienceleague.adobe.com/es/docs/commerce-admin/b2b/release-notes">Notas de la versión</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/install">Compositor</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/release-notes">Notas de la versión</a><br/>
           </td>
       </tr>
       <tr>
           <td>Detección de productos de IA</td>
-          <td>2.1.3</td>
-          <td>2.1.3</td>
-          <td>2.1.3</td>
+          <td>2.1.4</td>
+          <td>2.1.4</td>
+          <td>2.1.4</td>
           <td>no admitido</td>
           <td>no admitido</td>
           <td>no admitido</td>
           <td>
-              <a href="https://experienceleague.adobe.com/es/docs/commerce-admin/ai-product-discovery/prerequisites">Compositor</a><br/>
-              <a href="https://experienceleague.adobe.com/es/docs/commerce-admin/ai-product-discovery/release-notes">Notas de la versión</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/prerequisites">Compositor</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/release-notes">Notas de la versión</a><br/>
           </td>
       </tr>
       <tr>
@@ -122,7 +122,7 @@ ht-degree: 19%
           <td>3.6.0</td>
           <td>
               <a href="https://commercemarketplace.adobe.com/magento-experience-platform-connector.html">Mercado</a><br/>
-              <a href="https://experienceleague.adobe.com/es/docs/commerce/data-connection/release-notes">Notas de la versión</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce/data-connection/release-notes">Notas de la versión</a><br/>
           </td>
       </tr>
   </tbody>
