@@ -1,21 +1,9 @@
 ---
-product_v2:
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-    internal-label: Admin
-  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
-    internal-label: Developer
-level_v2:
-  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
-    internal-label: Experienced
-source-git-commit: 63e52c8451f368e2d2a36096fc11c7ead62ee94e
+source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
 workflow-type: tm+mt
-source-wordcount: '704'
+source-wordcount: '1014'
 ht-degree: 0%
 ---
-
 # Información general
 
 Este proyecto utiliza las tareas de Rake para automatizar partes del flujo de trabajo de documentación. La mayoría de las tareas se comparten entre repositorios de documentos de ExL Commerce y provienen de la joya [`adobe-comdox-exl-rake-tasks`](https://github.com/commerce-docs/adobe-comdox-exl-rake-tasks). A continuación se indican algunas tareas específicas de este repositorio.
@@ -57,13 +45,13 @@ whatsnew_consolidated:
   projects:
     - repo: commerce-operations.en
       title: Adobe Commerce operational guides
-      website: https://experienceleague.adobe.com/es/docs/commerce-operations/operational-guides/home
+      website: https://experienceleague.adobe.com/en/docs/commerce-operations/operational-guides/home
     - repo: commerce-webapi
       title: Adobe Commerce web APIs
       website: https://developer.adobe.com/commerce/webapi/
     - repo: commerce.en
       title: Adobe Commerce
-      website: https://experienceleague.adobe.com/es/docs/commerce
+      website: https://experienceleague.adobe.com/en/docs/commerce
 ```
 
 Mover entradas para cambiar el orden de la sección. Puede entrelazar libremente proyectos de ambas plataformas. Los nombres de repositorio que terminan con `.en` utilizan la ruta de origen ExL, `help/_includes/templated/whats-new.md`. Todos los demás repositorios utilizan la ruta de origen DevSite `src/pages/_includes/templated/whats-new.md`.
@@ -101,6 +89,34 @@ Las filas, duplicados, encabezados de proyecto de texto sin formato, frases de o
 La entrada ya debe existir. Ejecute `bundle exec rake whatsnew_consolidated` por separado cuando desee actualizarlo. La tarea de comentarios no obtiene contenido remoto, lee la configuración del proyecto ni regenera su entrada.
 
 La entrada faltante o mal formada falla en la tarea sin reemplazar una inclusión filtrada existente. El archivo de entrada nunca se modifica y la salida filtrada se publica automáticamente.
+
+### `check_product_availability_versions`
+
+Comprueba las versiones de extensión y servicio de [`_data/product-availability.yml`](_data/product-availability.yml) con sus notas de versión vinculadas. Utilice este procedimiento para actualizar los datos de disponibilidad del producto e identificar las entradas que requieren revisión manual.
+
+Solo se actualiza la versión de la fila de soporte técnico de cada producto marcada como `(latest)`. Las versiones de todas las demás filas de soporte permanecen sin cambios.
+
+**Uso:**
+
+```sh
+bundle exec rake check_product_availability_versions
+```
+
+La tarea no toma argumentos y requiere acceso de red a las notas de la versión vinculadas. Comprueba cada entrada en `extensions` y `services` mediante su dirección URL `docs.Release Notes` y la fila de soporte técnico cuyo valor `core` contiene `latest`.
+
+La versión actual sólo debe contener un número de versión de dos o tres partes, como `1.2` o `1.2.3`. La tarea solicita la dirección URL de las notas de la versión con un sufijo `.md`, sin ningún fragmento. Después de omitir el primer encabezado, utiliza el primer número de versión de un encabezado que no contiene un marcador alfa o beta.
+
+> **Nota:** Cuando agregue una nueva extensión o servicio, establezca `docs.Release Notes` en una página que incluya el último número de versión en un encabezado después del título de la página. Los ejemplos de encabezados admitidos son `## Version 1.2.3`, `## Live Search 4.7.2` y `### 2.15.0`. La tarea espera los encabezados de versión en el orden más reciente-primero. No se puede detectar un número de versión solo en el texto del cuerpo o en una tabla. Para ver ejemplos, compruebe las entradas de extensión y servicio existentes en [`_data/product-availability.yml`](_data/product-availability.yml) y sus notas de la versión vinculadas.
+
+**Salida:**
+
+- Actualiza `version` inmediatamente después de la fila de soporte de `(latest)` de cada producto cuando la versión detectada es diferente. Se trata de una comprobación de diferencias, no de una comparación de versiones más recientes.
+- Conserva otras filas de soporte, comentarios y formato en el archivo de datos.
+- Escribe `tmp/product-availability-report.md` e imprime el informe en la consola, incluidos los cambios de versión y las entradas que requieren revisión manual.
+
+Las direcciones URL que faltan en las notas de la versión, las versiones actuales inutilizables, los errores de recuperación y las notas de la versión sin una versión detectable dejan la entrada afectada sin cambios y aparecen en el informe. Estas entradas no fallan en la tarea, por lo que debe revisar el informe incluso cuando el comando se ejecute correctamente.
+
+La tarea actualiza únicamente los datos y el informe de YAML. No regenera la disponibilidad del producto incluida.
 
 ### `get_released_versions`
 
