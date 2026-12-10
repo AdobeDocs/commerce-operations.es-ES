@@ -1,6 +1,6 @@
 ---
 title: Directiva de ciclo vital de software
-description: Obtenga información sobre las fechas clave de fin de compatibilidad de software para las versiones de Adobe Commerce.
+description: Obtenga información acerca de la compatibilidad estándar de Adobe Commerce, la compatibilidad ampliada y el período transitorio de solo seguridad, con fechas de fin de soporte para cada línea de versión.
 exl-id: 9ee4ecc8-d893-412a-a605-5a8606a1b9a9
 nudge: true
 last-update: 2026-09-18
@@ -15,10 +15,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 78a34dc069a30b72a1e0baff36085a2458a05983
+source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
 workflow-type: tm+mt
-source-wordcount: '1353'
-ht-degree: 1%
+source-wordcount: '1557'
+ht-degree: 0%
 ---
 
 # directiva de ciclo vital de Adobe Commerce
@@ -33,13 +33,13 @@ El periodo de soporte estándar de tres años a partir de la fecha de disponibil
 
 - **Correcciones de calidad**: los clientes pueden obtener acceso a las correcciones de calidad poniéndose en contacto con el [Soporte técnico de Adobe Commerce](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) o a través del servicio de autoservicio [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es).
 
-- **Correcciones de seguridad**: Adobe proporciona correcciones de seguridad mediante parches de seguridad acumulativos y [archivos de parches de seguridad aislados](versioning-policy.md#isolated-security-patch-file) no acumulativos durante el período de compatibilidad de tres años.
+- **Correcciones de seguridad**: Adobe proporciona correcciones de seguridad mediante [parches de seguridad](versioning-policy.md#security-patch-release) acumulativos durante el período de compatibilidad de tres años. Para las vulnerabilidades con una puntuación de 9,0 o superior en el Sistema común de puntuación de vulnerabilidades (CVSS), Adobe también publica [correcciones de seguridad críticas aisladas](versioning-policy.md#isolated-critical-security-fix) opcionales.
 
 - **Revisiones**: para problemas de seguridad críticos, como vulnerabilidades de día cero, Adobe proporciona [revisiones](https://support.magento.com/hc/en-us/sections/360003869892-Known-issues-patches-attached-) para todos los clientes en una versión compatible, incluso si no se encuentran en la última versión de revisión o parche de seguridad. Tenga en cuenta que una revisión no es exhaustiva y no aborda todos los problemas de seguridad que se resolverían al actualizar a la última versión.
 
 ## Compatibilidad ampliada
 
-Adobe recomienda a los clientes que se actualicen lo antes posible. Sin embargo, para proporcionar una mayor flexibilidad para alinearse con los planes de actualización y las necesidades comerciales, Adobe ofrece un año de asistencia adicional sin coste adicional para los clientes de Adobe Commerce en las versiones 2.4.6 y 2.4.7. La extensión de soporte incluye parches de calidad y seguridad para la aplicación principal. La compatibilidad ampliada para las versiones de Adobe Commerce 2.4.4 y 2.4.5 finaliza en abril y agosto de 2026, según lo planificado.
+- Adobe recomienda a los clientes que se actualicen lo antes posible. Sin embargo, para proporcionar una mayor flexibilidad para alinearse con los planes de actualización y las necesidades comerciales, Adobe ofrece un año de asistencia adicional sin coste adicional para los clientes de Adobe Commerce en las versiones 2.4.6 y 2.4.7. La extensión de soporte incluye parches de calidad y seguridad para la aplicación principal. La compatibilidad ampliada para las versiones de Adobe Commerce 2.4.4 y 2.4.5 finaliza en abril y agosto de 2026, según lo planificado.
 
 >[!NOTE]
 >
@@ -47,7 +47,16 @@ Adobe recomienda a los clientes que se actualicen lo antes posible. Sin embargo,
 
 ## Período transitorio solo de seguridad
 
-Un período transitorio único y limitado en el tiempo solo está disponible para las versiones 2.4.4, 2.4.5 y 2.4.6 cuya compatibilidad ampliada finalizó en 2025 o 2026. El período transitorio solo de seguridad proporciona correcciones de seguridad aisladas limitadas únicamente (sin correcciones de calidad).
+Un período transitorio único y limitado en el tiempo disponible solo para las versiones 2.4.4, 2.4.5 cuya compatibilidad ampliada finalizó en 2025 o 2026, y 2.4.6 cuya compatibilidad ampliada finaliza el 31 de agosto de 2027. El periodo transitorio solo de seguridad proporciona correcciones de seguridad aisladas limitadas únicamente (sin correcciones de calidad) para 2.4.4 y 2.4.5, y parches -p de solo seguridad para 2.4.6.
+
+Para Adobe Commerce 2.4.6, este periodo se extiende desde el 1 de septiembre de 2027 hasta el 31 de mayo de 2028. Adobe continúa publicando `-p` parches de solo seguridad, como `2.4.6-p24`, `2.4.6-p25` y `2.4.6-p26`, sin nuevas correcciones de calidad. El Soporte de Adobe Commerce no proporciona correcciones para los errores funcionales escalados durante este periodo.
+
+Durante este período:
+
+- Adobe publica parches de seguridad aislados para 2.4.4 y 2.4.5, y `-p` parches de seguridad únicamente para 2.4.6.
+- Adobe no proporciona correcciones de calidad, [!DNL Quality Patches Tool] parches o asistencia de ingeniería a través del Soporte técnico de Adobe Commerce.
+- No se garantiza el cumplimiento de PCI. Ver [fin de vida útil de PHP y cumplimiento de PCI](#php-end-of-life-and-pci-compliance).
+- Los parches de seguridad aislados solo están disponibles para los clientes de Adobe Commerce, no para Magento Open Source.
 
 >[!IMPORTANT]
 >
@@ -62,6 +71,8 @@ La siguiente tabla muestra el ciclo de vida completo para cada versión de Adobe
 ## Cronología de soporte
 
 La cronología de soporte mapea los periodos de soporte trimestre a trimestre para cada línea de versión de Adobe Commerce. Utilice las tablas proporcionadas anteriormente en este tema para las fechas de finalización exactas.
+
+Para Adobe Commerce 2.4.6, el tercer trimestre de 2027 incluye una compatibilidad ampliada hasta el 31 de agosto y el inicio del período transitorio solo de seguridad el 1 de septiembre. Los parches de solo seguridad `-p` continúan hasta el 31 de mayo de 2028, sin nuevas correcciones de calidad.
 
 <table style="table-layout:auto">
 <thead>
@@ -128,8 +139,10 @@ La cronología de soporte mapea los periodos de soporte trimestre a trimestre pa
     <td>2.4.6</td>
     <td colspan="4"></td>
     <td colspan="15" style="background-color:#67ac68;"></td>
-    <td colspan="4" style="background-color:#ffd700;"></td>
-    <td colspan="10"></td>
+    <td colspan="3" style="background-color:#ffd700;"></td>
+    <td style="background-color:#ffd700;">Asistencia ampliada hasta el 31 de agosto; solo seguridad a partir del 1 de septiembre</td>
+    <td colspan="3" style="background-color:#FFBF00;">Solo seguridad: parches hasta el 31 de mayo de 2028; sin nuevas correcciones de calidad</td>
+    <td colspan="2"></td>
   </tr>
   <tr>
     <td>2.4.7</td>

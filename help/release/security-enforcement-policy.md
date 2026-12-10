@@ -35,9 +35,9 @@ level_v2:
     internal-label: Experienced
 badgePaas: 'label="Solo Adobe Commerce en la nube 2.4.4: 2.4.9" type="Informative" url="https://experienceleague.adobe.com/es/docs/commerce/user-guides/product-solutions" tooltip="Solo se aplica a Adobe Commerce en la versión de nube 2.4.4 a 2.4.9"'
 nudge: true
-source-git-commit: 5cfbac0f93bc8f82c1af04057c0d9ac3b1f3abb4
+source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2185'
 ht-degree: 0%
 ---
 
@@ -51,7 +51,7 @@ El panorama de la ciberseguridad está cambiando de manera fundamental, y los me
 
 En Adobe, seguimos comprometidos a abordar los riesgos en evolución y a garantizar que configuramos nuestros clientes de Adobe Commerce en la nube con los más altos estándares de seguridad. Esto incluye:
 
-1. Correcciones de seguridad aisladas mensualmente para una protección más rápida y predecible contra vulnerabilidades críticas
+1. Versiones mensuales de parches de seguridad y correcciones aisladas de seguridad críticas para una protección más rápida y predecible contra vulnerabilidades críticas
 
 2. Parches de nube para el paquete de Commerce para garantizar la entrega de parches y correcciones rápidas de Adobe que mejoren la integración con entornos de nube y permitan la resolución rápida de problemas críticos
 
@@ -156,8 +156,8 @@ Consulte las acciones necesarias para su versión de Adobe Commerce en la siguie
 
 | Versión actual de Adobe Commerce en la nube | Acción requerida | Plazo |
 | --- |--- |--- |
-| Versión 2.4.4 o 2.4.5 | Actualice a Adobe Commerce en la nube versión 2.4.9 (o la versión más reciente) o migre a [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: las versiones 2.4.4 y 2.4.5 solo recibirán correcciones de seguridad limitadas y aisladas para la aplicación principal hasta el 31 de mayo de 2027. Esto no incluye correcciones de calidad, compatibilidad con dependencias de aplicaciones (por ejemplo, PHP) ni actualizaciones de dependencias de la plataforma. Consulte la [Política de ciclo de vida](/help/release/lifecycle-policy.md) de Adobe. | 1 de junio de 2027 |
-| Versión 2.4.6 o 2.4.7 | Actualice a Adobe Commerce en la nube versión 2.4.9 (o la versión más reciente) o migre a [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: la versión 2.4.6 recibirá soporte ampliado hasta el 30 de agosto de 2027 y solo recibirá correcciones de seguridad aisladas y limitadas para la aplicación principal hasta el 31 de mayo de 2028. La versión 2.4.7 recibirá soporte estándar hasta el 31 de mayo de 2027 y soporte ampliado hasta el 31 de mayo de 2028. Consulte la [Política de ciclo de vida](/help/release/lifecycle-policy.md) de Adobe. | 1 de junio de 2028 |
+| Versión 2.4.4 o 2.4.5 | Actualice a Adobe Commerce en la nube versión 2.4.9 (o la versión más reciente) o migre a [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: las versiones 2.4.4 y 2.4.5 solo recibirán parches aislados de seguridad limitados para la aplicación principal hasta el 31 de mayo de 2027. Esto no incluye correcciones de calidad, compatibilidad con dependencias de aplicaciones (por ejemplo, PHP) ni actualizaciones de dependencias de la plataforma. Consulte la [Política de ciclo de vida](/help/release/lifecycle-policy.md) de Adobe. | 1 de junio de 2027 |
+| Versión 2.4.6 o 2.4.7 | Actualice a Adobe Commerce en la nube versión 2.4.9 (o la versión más reciente) o migre a [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: la versión 2.4.6 recibirá soporte ampliado hasta el 31 de agosto de 2027 y recibirá parches de solo seguridad -p para la aplicación principal hasta el 31 de mayo de 2028. La versión 2.4.7 recibirá soporte estándar hasta el 31 de mayo de 2027 y soporte ampliado hasta el 31 de mayo de 2028. Consulte la [Política de ciclo de vida](/help/release/lifecycle-policy.md) de Adobe. | 1 de junio de 2028 |
 | Versión 2.4.8 o 2.4.9 | No es necesaria ninguna acción de actualización de la versión de Adobe Commerce en la nube. Los plazos de dependencia de software de terceros de la Acción 1 aún se aplican.<br>Motivo: no se estableció un plazo. | No aplicable |
 
 #### Paso 2: Determinar la ruta de actualización o migración

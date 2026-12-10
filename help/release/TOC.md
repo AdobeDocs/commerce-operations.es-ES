@@ -4,10 +4,10 @@ user-guide-description: Acceda a toda la información de la versión de los parc
 feature: Release Notes
 recommendations: noDisplay, noCatalog
 nudge: true
-source-git-commit: ffc6ecc659b60ec50957942a2102f4b804a8b424
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '114'
-ht-degree: 30%
+source-wordcount: '112'
+ht-degree: 31%
 ---
 
 # Información de versión {#release}
@@ -55,7 +55,7 @@ ht-degree: 30%
 - Planificación y políticas {#planning}
   - [Política de ciclo vital](lifecycle-policy.md)
   - [Acciones y plazos necesarios para proteger los entornos de Commerce](security-enforcement-policy.md)
-  - [Política de parches aislados de seguridad mensual](monthly-isolated-security-patches.md)
+  - [Política de parches de seguridad](security-patching-policy.md)
   - [Directiva de versiones](versioning-policy.md)
   - [Programación de versiones](schedule.md)
 - [Características por versión](features.md)

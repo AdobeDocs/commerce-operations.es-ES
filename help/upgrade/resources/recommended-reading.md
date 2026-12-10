@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '441'
+source-wordcount: '443'
 ht-degree: 2%
 ---
 # Lectura recomendada para planificar la actualización
@@ -31,7 +31,7 @@ Siga aprendiendo sobre las actualizaciones de Adobe Commerce con los recursos de
             <li><a href="https://blog.adobe.com/">Blog de Adobe</a></li>
             <li><a href="https://blog.adobe.com/">Blog de desarrolladores de Adobe</a></li>
             <li><a href="https://experienceleague.adobe.com/es/docs/commerce-knowledge-base/kb/overview">Centro de ayuda de Adobe</a></li>
-            <li><a href="https://helpx.adobe.com/es/security/security-bulletin.html">Boletín de seguridad de Adobe</a></li>
+            <li><a href="https://www.adobe.com/trust/security/bulletins-and-advisories.html">Boletín de seguridad de Adobe</a></li>
             <li><a href="https://developer.adobe.com/commerce/">Adobe Commerce en el sitio de Adobe Developer</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce-operations/release/notes/overview.html?lang=es">Notas de la versión de Adobe Commerce en la nube o locales</a></li>
             <li><a href="https://solutionpartners.adobe.com/solution-partners.html">Portal de socios de soluciones</a></li>
