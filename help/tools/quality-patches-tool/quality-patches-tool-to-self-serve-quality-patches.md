@@ -19,26 +19,32 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: a3013213045d429e3534415b035c1967d5f57d72
+source-git-commit: 5219b4574e819db7cb72abdbdfbe30a562e9120c
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 # [!DNL Quality Patches Tool]: herramienta de autoservicio para parches de calidad
 
-[!DNL Quality Patches Tool] le permite aplicar, revertir y ver información general sobre los parches de calidad disponibles para su versión instalada de Adobe Commerce (tanto local como en la infraestructura en la nube) o Magento Open Source.
+[!DNL Quality Patches Tool] le permite buscar, aplicar, revertir y revisar los parches de calidad disponibles para su versión instalada de Adobe Commerce (infraestructura local o en la nube) o Magento Open Source.
 
-La herramienta proporciona una resolución de problemas de autoservicio más rápida, lo que le permite aplicar fácilmente los parches sugeridos por el Soporte de Adobe Commerce para los problemas que pueda experimentar con Adobe Commerce.
+La herramienta permite una resolución de problemas de autoservicio más rápida, ya que le ayuda a aplicar los parches sugeridos por el Soporte técnico de Adobe Commerce para los problemas que afectan a su instalación.
+
+QPT complementa el ciclo normal de lanzamiento de Adobe Commerce. Distribuye un conjunto específico de correcciones seleccionadas para tener un impacto amplio en toda la base de comerciantes, fuera de los lanzamientos de productos programados.
+
+Es posible que las correcciones de errores individuales no estén disponibles a través de QPT. La herramienta está pensada para la resolución de problemas específicos, no para el mantenimiento continuo. Para obtener una estrategia de corrección de calidad a largo plazo, actualice a la última versión compatible de Adobe Commerce.
+
+Los parches QPT abordan los problemas de calidad y no sustituyen las actualizaciones de seguridad necesarias. Antes de aplicar un parche, mantenga su instalación actualizada con la versión del parche de seguridad aplicable y siga la [directiva de parches de seguridad de Adobe Commerce](/help/release/security-patching-policy.md).
 
 >[!NOTE]
 >
->Debe utilizar la herramienta para extraer las correcciones de calidad necesarias según sea necesario, solo caso por caso y no como un enfoque a largo plazo para mantener el código de Adobe Commerce y Magento Open Source. La actualización a la versión más reciente de Adobe Commerce o Magento Open Source sigue siendo el mejor método para resolver los problemas de calidad y debe tener prioridad.
+>Utilice QPT para abordar problemas de calidad específicos caso por caso. Priorice la actualización a la última versión compatible de Adobe Commerce o Magento Open Source para resolver problemas de calidad y mantener la instalación.
 
 ## Obtener y usar [!DNL Quality Patches Tool]
 
-La herramienta está disponible como paquete de composición. Para Adobe Commerce sobre la infraestructura en la nube, el paquete está incluido en el paquete ECE-Tools.
+La herramienta está disponible como paquete de Compositor. Para Adobe Commerce sobre la infraestructura en la nube, el paquete está incluido en el paquete ECE-Tools.
 
-Una vez instalada la herramienta, puede comprobar si hay parches disponibles y aplicarlos o revertirlos en cualquier momento.
+Después de instalar la herramienta, puede comprobar si hay parches disponibles y aplicarlos o revertirlos según sea necesario.
 
 ## Lectura relacionada
 
@@ -46,3 +52,4 @@ Una vez instalada la herramienta, puede comprobar si hay parches disponibles y a
 * Notas de la versión de Parches de calidad {#quality-patches-tool-release-notes}
   * [Notas de la versión de Quality Patches Tool v1.0.3-1.0.26](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [Notas de la versión de la herramienta Parches de calidad v1.1.0-1.1.X](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+  * [[!DNL Quality Patches Tool]: buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)
