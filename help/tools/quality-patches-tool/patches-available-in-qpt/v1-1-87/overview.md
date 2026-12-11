@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 74491ec5d49be7a774bb3af0246e4e36d2e2391f
+source-git-commit: 624acd40ee824e852a0a1418675a35197567bafc
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -72,7 +72,7 @@ QPT v1.1.87 incluye los siguientes parches:
 1. **ACP2E-5257**: soluciona el problema de que agregar un producto al carro de compras es lento para los clientes que usan catálogos compartidos, especialmente en tiendas con catálogos de productos grandes o con muchas asignaciones de catálogos compartidos.
 1. **ACP2E-5278**: corrige el problema en el que falla la exportación de conjuntos de datos grandes para [!DNL Advanced Reporting].
 1. **ACP2E-5305**: corrige el problema en el que aparece un error de obsolescencia de PHP 8.5 al crear o editar una tasa de impuestos.
-1. **ACP2E-5320**: corrige el problema en el que una actualización parcial de la cuenta del cliente a través de la API restablece los atributos del cliente con valores predeterminados, incluso cuando esos atributos no están incluidos en la solicitud.
+1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: corrige el problema en el que una actualización parcial de la cuenta del cliente a través de la API restablece los atributos del cliente con valores predeterminados, incluso cuando esos atributos no están incluidos en la solicitud.
 1. **ACP2E-5346**: corrige el problema en el que la mutación de GraphQL `updateCustomerV2` tarda más en responder a medida que aumenta el recuento de direcciones guardadas de un cliente, incluso cuando la actualización solo cambia un campo de cuenta.
 1. **ACP2E-5367**: corrige el problema en el que los visitantes invitados que coinciden con un segmento de clientes causan una fragmentación de **[!UICONTROL Full Page Cache]** innecesaria.
 1. **ACP2E-5375**: corrige el problema en el que las actualizaciones simultáneas a suscripciones para la misma tabla de base de datos pueden fallar con un interbloqueo de base de datos o un error *déclencheur ya existe*.
