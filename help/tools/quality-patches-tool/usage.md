@@ -35,12 +35,12 @@ QPT está diseñado para la resolución de problemas específicos, no para el ma
 
 QPT no reemplaza las actualizaciones de Adobe Commerce, los procedimientos de actualización de seguridad ni el desarrollo personalizado.
 
-Vea el [vídeo técnico](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html) para aprender a utilizar la herramienta Parches de calidad.
+Vea el [vídeo técnico](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html?lang=es) para aprender a utilizar la herramienta Parches de calidad.
 
 >[!INFO]
 >
 >Consulte [Aplicar parches individuales](#apply-individual-patches) para obtener instrucciones sobre cómo aplicar parches a sus proyectos de Adobe Commerce.
->Ver [[!DNL Quality Patches Tool]: busque parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) para ver los parches publicados y sus versiones de Adobe Commerce admitidas.
+>Ver [[!DNL Quality Patches Tool]: busque parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es) para ver los parches publicados y sus versiones de Adobe Commerce admitidas.
 
 >[!WARNING]
 >
@@ -89,7 +89,7 @@ Los parches disponibles están determinados por:
 
 | Tipo | Descripción |
 |--- |--- |
-| Opcional | Todos los parches del paquete [!DNL Quality Patches Tool] y [Commerce on Cloud Infrastructure Guide > Apply patch](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html) son opcionales para las instalaciones de Adobe Commerce. |
+| Opcional | Todos los parches del paquete [!DNL Quality Patches Tool] y [Commerce on Cloud Infrastructure Guide > Apply patch](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html?lang=es) son opcionales para las instalaciones de Adobe Commerce. |
 | Obsoleto | Un parche que ya no se recomienda usar y que normalmente se ha sustituido por un parche alternativo. Si ha aplicado el parche, le recomendamos que lo revierta. Una vez revertido el parche, se elimina de la tabla de estado. |
 
 ### Estado del parche
@@ -112,7 +112,7 @@ Los parches disponibles están determinados por:
 
 >[!WARNING]
 >
->Pruebe parches en un entorno de ensayo o desarrollo antes de implementarlos en producción. Cree una copia de seguridad antes de aplicar parches. Ver [Realizar copia de seguridad y revertir el sistema de archivos, los medios y la base de datos](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Pruebe parches en un entorno de ensayo o desarrollo antes de implementarlos en producción. Cree una copia de seguridad antes de aplicar parches. Ver [Realizar copia de seguridad y revertir el sistema de archivos, los medios y la base de datos](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=es).
 
 Antes de aplicar un parche, revise la descripción del parche para determinar si el problema afecta a su entorno.
 
@@ -142,7 +142,7 @@ Después de aplicar un parche, limpie la caché antes de validar los cambios:
 
 >[!WARNING]
 >
->Pruebe la reversión de parches en un entorno de ensayo o desarrollo antes de su implementación en producción. Cree una copia de seguridad antes de revertir los parches. Ver [Realizar copia de seguridad y revertir el sistema de archivos, los medios y la base de datos](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Pruebe la reversión de parches en un entorno de ensayo o desarrollo antes de su implementación en producción. Cree una copia de seguridad antes de revertir los parches. Ver [Realizar copia de seguridad y revertir el sistema de archivos, los medios y la base de datos](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=es).
 
 Para revertir una única revisión, ejecute el siguiente comando donde `ACP2E-XXXX` es el identificador de revisión especificado en la tabla de estado:
 
