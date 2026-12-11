@@ -4,9 +4,9 @@ user-guide-description: Obtenga información sobre las distintas herramientas qu
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: b5caa8e70da9675149fc949d6c7fafbc3bdcb849
+source-git-commit: 27b71f5beee6d93623d84de57c18c644da089ebd
 workflow-type: tm+mt
-source-wordcount: '11774'
+source-wordcount: '11786'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,7 @@ ht-degree: 0%
       - [ACP2E-5050: Al visualizar o guardar la RMA en el administrador, no se muestra el número de RMA en el informe Registros de acciones](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - Versión 1.1.87 {#v1-1-87}
       - [Información general:  [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5320: La actualización parcial del cliente mediante API restablece los atributos a los valores por defecto](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)
   - [Comprobar parche para el problema de Adobe Commerce con la herramienta Parches de calidad](quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)
 - Referencia de herramientas de la línea de comandos {#cli-reference}
   - [Adobe Commerce (local)](reference/commerce-on-premises.md)

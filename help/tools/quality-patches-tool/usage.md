@@ -1,6 +1,6 @@
 ---
 title: Instalación y uso
-description: Aprenda a utilizar la herramienta Parches de calidad para aplicar y administrar parches para Adobe Commerce. Descubra las técnicas de prueba, aplicación y administración de parches.
+description: Aprenda a utilizar la herramienta Parches de calidad para revisar, aplicar, revertir y administrar parches de calidad para Adobe Commerce.
 exl-id: f9ad37e9-2d0f-4bc8-a98b-6d60b6f56d42
 feature: Configuration, Install
 type: Troubleshooting
@@ -20,30 +20,37 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 5219b4574e819db7cb72abdbdfbe30a562e9120c
 workflow-type: tm+mt
-source-wordcount: '944'
+source-wordcount: '1065'
 ht-degree: 0%
 ---
 # Instalación y uso
 
-[[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) ofrece parches individuales desarrollados por Adobe y la comunidad de Magento Open Source. Permite aplicar, revertir y ver información general sobre todos los parches individuales disponibles para la versión instalada de Adobe Commerce. Puede aplicar parches a proyectos de Adobe Commerce independientemente de quién lo haya desarrollado. Por ejemplo, puede aplicar un parche desarrollado por la comunidad a proyectos de Adobe Commerce.
+[[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) (QPT) proporciona una colección revisada de correcciones de calidad desarrolladas por Adobe y la comunidad de Magento Open Source. Use QPT para revisar, aplicar, revertir y administrar parches para su instalación de Adobe Commerce o Magento Open Source.
 
-Vea este [vídeo técnico](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html?lang=es) y aprenda a utilizar la herramienta Parches de calidad para Adobe Commerce.
+QPT complementa el ciclo normal de versiones de Adobe Commerce mediante la distribución de un conjunto específico de correcciones seleccionadas para tener un impacto amplio en toda la base de comerciantes, fuera de las versiones de productos programadas. Es posible que las correcciones de errores individuales no estén disponibles a través de QPT y que la disponibilidad de los parches varíe según la versión de Adobe Commerce. Si un parche no está disponible, no indica necesariamente que el problema no sea compatible.
+
+QPT está diseñado para la resolución de problemas específicos, no para el mantenimiento en curso. Para obtener una estrategia de corrección de calidad a largo plazo, actualice a la última versión compatible de Adobe Commerce. Los parches QPT abordan los problemas de calidad y no sustituyen las actualizaciones de seguridad necesarias. Antes de aplicar un parche, mantenga su instalación actualizada con la versión del parche de seguridad aplicable y siga la [directiva de parches de seguridad de Adobe Commerce](/help/release/security-patching-policy.md).
+
+QPT no reemplaza las actualizaciones de Adobe Commerce, los procedimientos de actualización de seguridad ni el desarrollo personalizado.
+
+Vea el [vídeo técnico](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html?lang=es) para aprender a utilizar la herramienta Parches de calidad.
 
 >[!INFO]
 >
->Consulte [Aplicar parches individuales](#apply-individual-patches) para obtener instrucciones sobre cómo aplicar parches a sus proyectos de Adobe Commerce. Ver [[!DNL Quality Patches Tool]: buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es) para revisar una lista completa de parches publicados.
+>Consulte [Aplicar parches individuales](#apply-individual-patches) para obtener instrucciones sobre cómo aplicar parches a sus proyectos de Adobe Commerce.
+>Ver [[!DNL Quality Patches Tool]: busque parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es) para ver los parches publicados y sus versiones de Adobe Commerce admitidas.
 
 >[!WARNING]
 >
->No se recomienda usar [!DNL Quality Patches Tool] para aplicar una gran cantidad de revisiones porque aumenta la complejidad del código y dificulta la actualización a una nueva versión.
+>La aplicación de un gran número de parches puede aumentar la complejidad de la base de código y dificultar las futuras actualizaciones. Cuando sea posible, actualice a una versión de Adobe Commerce compatible en lugar de depender de varios parches individuales.
 
 ## Instalar
 
->[!INFO]
->
->Si aún no está instalado, debe instalar [[!DNL Git]](https://github.com/git-guides/install-git) o [Patch](https://man7.org/linux/man-pages/man1/patch.1.html) antes de instalar [!DNL Quality Patches Tool]. Agregue el paquete Compositor `magento/quality-patches` a su archivo `composer.json`:
+Para Adobe Commerce en la infraestructura en la nube, el paquete `magento/quality-patches` está incluido en el paquete ECE-Tools. Para implementaciones locales y Magento Open Source, agregue el paquete al proyecto.
+
+Antes de instalar el paquete en una implementación local o un proyecto de Magento Open Source, instale [[!DNL Git]](https://github.com/git-guides/install-git) o [Patch](https://man7.org/linux/man-pages/man1/patch.1.html). A continuación, agregue el paquete Compositor `magento/quality-patches` a `composer.json`:
 
 ```shell
 composer require magento/quality-patches
@@ -51,13 +58,13 @@ composer require magento/quality-patches
 
 ## Ver parches individuales
 
-Para ver la lista de parches individuales disponibles para su versión de Adobe Commerce:
+Para ver los parches disponibles para su versión de Adobe Commerce:
 
 ```shell
 ./vendor/bin/magento-patches status
 ```
 
-Verá un resultado similar al siguiente:
+Ejemplo de salida:
 
 | Id | Título | Tipo | Estado | Detalles |
 |--- |--- |--- |--- |--- |
@@ -73,45 +80,55 @@ Verá un resultado similar al siguiente:
 
 Adobe Commerce 2.3.5.
 
-La tabla de estado incluye:
+Los parches disponibles están determinados por:
+- La versión de Adobe Commerce instalada.
+- La versión instalada de QPT.
+- Requisitos de compatibilidad de parches.
 
-- **Tipo**:
-  - `Optional`: todos los parches del paquete [!DNL Quality Patches Tool] y [Commerce en la guía de infraestructura en la nube > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) son opcionales para las instalaciones de Adobe Commerce.
-  - `Deprecated`: Adobe ha desaprobado el parche individual. Si ha aplicado el parche, le recomendamos que lo revierta. La operación de reversión también elimina el parche de la tabla de estado.
+### Tipos de parches
 
-- **Estado**:
-  - `Applied`: se ha aplicado el parche.
-  - `Not applied`: no se ha aplicado el parche.
-  - `N/A`: el estado del parche no se puede definir debido a varios conflictos.
+| Tipo | Descripción |
+|--- |--- |
+| Opcional | Todos los parches del paquete [!DNL Quality Patches Tool] y [Commerce on Cloud Infrastructure Guide > Apply patch](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html?lang=es) son opcionales para las instalaciones de Adobe Commerce. |
+| Obsoleto | Un parche que ya no se recomienda usar y que normalmente se ha sustituido por un parche alternativo. Si ha aplicado el parche, le recomendamos que lo revierta. Una vez revertido el parche, se elimina de la tabla de estado. |
 
-- **Detalles**:
-  - `Affected components`: la lista de módulos afectados.
-  - `Required patches`: la lista de parches que se deben aplicar para que un parche indicado funcione correctamente (dependencias).
-  - `Recommended replacement`: el parche que se recomienda para reemplazar un parche obsoleto.
+### Estado del parche
 
->[!INFO]
->
->Después de actualizar a una nueva versión de Adobe Commerce, debe volver a aplicar los parches si estos no están incluidos en la nueva versión. Ver [Volver a aplicar parches después de una actualización](#re-apply-patches-after-an-upgrade).
+| Estado | Descripción |
+|--- |--- |
+| Aplicado | Se ha aplicado el parche. |
+| No aplicado | No se ha aplicado el parche. |
+| N/D | No se puede determinar el estado del parche debido a varios conflictos. |
+
+### Detalles del parche
+
+| Detalle | Descripción |
+|--- |--- |
+| Componentes afectados | Los módulos de Adobe Commerce afectados por el problema. |
+| Parches necesarios | Parches que deben aplicarse antes de que el parche seleccionado pueda funcionar correctamente. |
+| Reemplazo recomendado | Un parche que es el reemplazo recomendado de un parche obsoleto. |
 
 ## Aplicar parches individuales {#apply-individual-patches}
 
 >[!WARNING]
 >
->Se recomienda probar todos los parches en un entorno de ensayo o desarrollo antes de implementarlos en producción. También se recomienda realizar una copia de seguridad de los datos antes de aplicar un parche. Consulte [Copia de seguridad y reversión del sistema de archivos, medios y base de datos](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=es).
+>Pruebe parches en un entorno de ensayo o desarrollo antes de implementarlos en producción. Cree una copia de seguridad antes de aplicar parches. Ver [Realizar copia de seguridad y revertir el sistema de archivos, los medios y la base de datos](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=es).
 
-Para aplicar un solo parche, ejecute el siguiente comando donde `MAGETWO-XXXX` es el ID de parche especificado en la tabla de estado:
+Antes de aplicar un parche, revise la descripción del parche para determinar si el problema afecta a su entorno.
 
-```shell
-./vendor/bin/magento-patches apply MAGETWO-XXXX
-```
-
-También puede aplicar varios parches al mismo tiempo separando cada ID de parche adicional con un espacio:
+Para aplicar un solo parche, ejecute el siguiente comando donde `ACP2E-XXXX` es el ID de parche especificado en la tabla de estado:
 
 ```shell
-./vendor/bin/magento-patches apply MAGETWO-XXXX MAGETWO-YYYY
+./vendor/bin/magento-patches apply ACP2E-XXXX
 ```
 
-Debe limpiar la caché después de aplicar los parches para ver los cambios en la aplicación de Adobe Commerce:
+También puede aplicar varios parches separando los ID de los parches con espacios:
+
+```shell
+./vendor/bin/magento-patches apply ACP2E-XXXX ACP2E-YYYY
+```
+
+Después de aplicar un parche, limpie la caché antes de validar los cambios:
 
 ```shell
 ./bin/magento cache:clean
@@ -119,24 +136,24 @@ Debe limpiar la caché después de aplicar los parches para ver los cambios en l
 
 >[!INFO]
 >
->Considere la posibilidad de mantener una lista de parches aplicados en una ubicación diferente. Es posible que tenga que volver a aplicar algunos de ellos después de actualizar a una nueva versión de Adobe Commerce. Ver [Volver a aplicar parches después de una actualización](#re-apply-patches-after-an-upgrade).
+>Después de actualizar a una nueva versión de Adobe Commerce, vuelva a aplicar los parches que no estén incluidos en esa versión. Ver [Volver a aplicar parches después de una actualización](#re-apply-patches-after-an-upgrade). Antes de la actualización, Adobe recomienda mantener un registro de las revisiones aplicadas al proyecto. Este registro puede ayudarle a identificar cualquier parche que deba volver a aplicarse después de la actualización.
 
 ## Reversión de parches individuales
 
 >[!WARNING]
 >
->Se recomienda probar todos los parches en un entorno de ensayo o desarrollo antes de implementarlos en producción. También se recomienda realizar una copia de seguridad de los datos antes de aplicar un parche. Consulte [Copia de seguridad y reversión del sistema de archivos, medios y base de datos](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=es).
+>Pruebe la reversión de parches en un entorno de ensayo o desarrollo antes de su implementación en producción. Cree una copia de seguridad antes de revertir los parches. Ver [Realizar copia de seguridad y revertir el sistema de archivos, los medios y la base de datos](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=es).
 
-Para revertir una única revisión, ejecute el siguiente comando donde `MAGETWO-XXXX` es el identificador de revisión especificado en la tabla de estado:
+Para revertir una única revisión, ejecute el siguiente comando donde `ACP2E-XXXX` es el identificador de revisión especificado en la tabla de estado:
 
 ```shell
-./vendor/bin/magento-patches revert MAGETWO-XXXX
+./vendor/bin/magento-patches revert ACP2E-XXXX
 ```
 
-Además, puede revertir varios parches al mismo tiempo separando cada ID de parche adicional con un espacio:
+Para revertir varios parches:
 
 ```shell
-./vendor/bin/magento-patches revert MAGETWO-XXXX MAGETWO-YYYY
+./vendor/bin/magento-patches revert ACP2E-XXXX ACP2E-YYYY
 ```
 
 Para revertir todos los parches aplicados:
@@ -145,25 +162,25 @@ Para revertir todos los parches aplicados:
 ./vendor/bin/magento-patches revert --all
 ```
 
-Debe limpiar la caché después de revertir los parches para ver los cambios en la aplicación de Adobe Commerce:
+Después de revertir los parches, limpie la caché antes de validar los cambios:
 
 ```shell
 ./bin/magento cache:clean
 ```
 
-## Obtener actualizaciones
+## Actualizar QPT
 
-Adobe Commerce publica periódicamente nuevos parches individuales. Debe actualizar [!DNL Quality Patches Tool] para obtener nuevos parches individuales:
+Adobe publica periódicamente nuevos parches individuales. Para acceder a las revisiones recién publicadas, actualice [!DNL Quality Patches Tool] a la versión más reciente:
 
 ```shell
 composer update magento/quality-patches
 ```
 
-Ver los parches añadidos:
+Para ver los parches recién disponibles, ejecute:
 
 >[!TIP]
 >
->Los nuevos parches de adición se muestran en la parte inferior de la tabla.
+>Los parches añadidos en la última versión se muestran en la parte inferior de la tabla.
 
 ```shell
 ./vendor/bin/magento-patches status
@@ -171,25 +188,23 @@ Ver los parches añadidos:
 
 ## Volver a aplicar parches después de una actualización {#re-apply-patches-after-an-upgrade}
 
-Al actualizar a una nueva versión de Adobe Commerce, debe volver a aplicar los parches si estos no se incluyen en la nueva versión.
-
-Para volver a aplicar parches:
+Después de actualizar Adobe Commerce, vuelva a aplicar los parches que no estén incluidos en la versión actualizada.
 
 1. Actualizar [!DNL Quality Patches Tool]:
 
    ```shell
-   composer update magento/quality-patches.
+   composer update magento/quality-patches
    ```
 
-1. Abra la lista de parches aplicados anteriormente, que se recomendó en [Aplicar parches individuales](#apply-individual-patches).
+1. Revise el registro de parches aplicados anteriormente que mantuvo antes de la actualización. Consulte la recomendación en [Aplicar parches individuales](#apply-individual-patches).
 
-1. Aplique los parches:
+1. Aplique los parches que aún sean necesarios:
 
    ```shell
-   ./vendor/bin/magento-patches apply MAGETWO-XXXX
+   ./vendor/bin/magento-patches apply ACP2E-XXXX
    ```
 
-   La práctica recomendada es aplicar los parches de uno en uno.
+   La aplicación de parches individualmente puede facilitar la validación y la resolución de problemas.
 
 1. Limpie la caché:
 
@@ -203,4 +218,4 @@ Para volver a aplicar parches:
 
 ## Registro
 
-El [!DNL Quality Patches Tool] registra todas las operaciones en el archivo `<Magento_root>/var/log/patch.log`.
+El [!DNL Quality Patches Tool] registra todas las operaciones en el archivo `<Commerce_root>/var/log/patch.log`.
