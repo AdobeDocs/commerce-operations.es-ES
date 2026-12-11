@@ -613,7 +613,7 @@ Se ha mejorado la carga de archivos para el componente de interfaz de usuario pe
 
 _ACP2E-4162 - [Contribución de código de GitHub](https://github.com/magento/magento2/commit/ee918f0d)_
 
-#### [En Prem] Pedidos/Compañías/Clientes Recién Creados Incluidos Automáticamente En El Ámbito &quot;Seleccionar Todo&quot; Durante El Proceso De Selección
+#### [En Prem] Pedidos/Compañías/Clientes Recién Creados Incluidos Automáticamente En El Ámbito &quot;Select All&quot; Durante El Proceso De Selección
 
 Se ha corregido el problema que causaba que, al seleccionar manualmente todos los registros en una página de cuadrícula de administración obsoleta, se eliminaran involuntariamente todos los registros al realizar acciones masivas. Anteriormente, la cuadrícula cambiaba automáticamente al modo &quot;seleccionar todo&quot; internamente cuando el número de elementos seleccionados coincidía con el recuento total, lo que provocaba que las acciones masivas afectaran a todos los registros en lugar de solo a los seleccionados explícitamente.
 
@@ -1822,7 +1822,7 @@ _ACP2E-3949_
 
 #### La página de devolución de pedidos de [Cloud] para la fila de productos del paquete se deselecciona automáticamente
 
-Anteriormente, para el producto del paquete Enviar juntos de vuelta en la vista de cuadrícula del panel de administración, teníamos una opción &quot;Seleccionar elementos&quot; que creaba confusión para la opción Enviar juntos del producto del paquete. Después de aplicar esta corrección, para los envíos de productos agrupados, ya no hay la opción &quot;Seleccionar elementos&quot;.
+Anteriormente, para el producto del paquete Enviar juntos de vuelta en la vista de cuadrícula del panel de administración, teníamos una opción &quot;Elementos de Select&quot; que creaba confusión para la opción Enviar juntos del producto del paquete. Después de aplicar esta corrección, para los envíos de productos agrupados, no hay más opciones de &quot;artículos Select&quot;.
 
 _ACP2E-4180_
 
@@ -3892,7 +3892,7 @@ _ACP2E-4720 - [Contribución de código de GitHub](https://github.com/magento/ma
 
 #### Problema con la selección de opciones simple al devolver productos agrupados
 
-Anteriormente, antes de que se implementara esta corrección, para los productos agrupados con la opción de enviar artículos por separado para las devoluciones, la función &quot;Seleccionar artículos&quot; solo abría el bloque emergente por primera vez. Después de seleccionar o cerrar el bloque emergente, no lo abría cada vez que se llamaba a la función &quot;Seleccionar elementos&quot;. Sin embargo, después de aplicar esta corrección, el problema se ha resuelto y la función ahora funciona según lo previsto.
+Anteriormente, antes de que se implementara esta corrección, para los productos agrupados con la opción de enviar artículos por separado para las devoluciones, la función &quot;Artículos de Select&quot; solo abría el bloque emergente por primera vez. Después de seleccionar o cerrar el bloque emergente, no lo abría cada vez que se llamaba a la función &quot;Elementos de Select&quot;. Sin embargo, después de aplicar esta corrección, el problema se ha resuelto y la función ahora funciona según lo previsto.
 
 _ACP2E-4407_
 
@@ -4157,7 +4157,7 @@ _ACP2E-4226_
 
 #### No se puede navegar entre sitios web en la vista previa Programar actualización
 
-Antes de esta corrección, la vista previa de la actualización programada se dañaría al intentar obtener una vista previa del contenido de las tiendas con dominios personalizados. Después de esta corrección, los dominios de tienda personalizados se pueden previsualizar tal cual y navegar dentro del iframe de vista previa. La corrección cubre productos, categorías, páginas de CMS y bloques de CMS, y admite vínculos de navegación con etiquetas de marcado `{{store url}}`, como se documenta en [Variables de Adobe Commerce y Etiquetas de marcado](https://experienceleague.adobe.com/es/docs/commerce-admin/systems/variables/markup-tags).
+Antes de esta corrección, la vista previa de la actualización programada se dañaría al intentar obtener una vista previa del contenido de las tiendas con dominios personalizados. Después de esta corrección, los dominios de tienda personalizados se pueden previsualizar tal cual y navegar dentro del iframe de vista previa. La corrección cubre productos, categorías, páginas de CMS y bloques de CMS, y admite vínculos de navegación con etiquetas de marcado `{{store url}}`, como se documenta en [Variables de Adobe Commerce y Etiquetas de marcado](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/variables/markup-tags).
 
 _ACP2E-4308 - [Contribución de código de GitHub](https://github.com/magento/magento2/commit/0a3b7032)_
 
