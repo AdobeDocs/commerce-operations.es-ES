@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '755'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # Información general: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -74,7 +74,7 @@ QPT v1.1.87 incluye los siguientes parches:
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**: corrige el problema en el que la mutación de GraphQL updateCustomerV2 tarda más en responder a medida que aumenta el recuento de direcciones guardadas de un cliente, incluso cuando la actualización solo cambia un campo de cuenta.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: corrige el problema en el que aparece un error de obsolescencia de PHP 8.5 al crear o editar una tasa de impuestos.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: corrige el problema en el que una actualización parcial de la cuenta del cliente a través de la API restablece los atributos del cliente con valores predeterminados, incluso cuando esos atributos no están incluidos en la solicitud.
-1. **ACP2E-5367**: corrige el problema en el que los visitantes invitados que coinciden con un segmento de clientes causan una fragmentación de **[!UICONTROL Full Page Cache]** innecesaria.
+1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**: corrige un problema en el cual los visitantes invitados que coinciden con un segmento de cliente provocaban una fragmentación innecesaria de la caché de páginas completas.
 1. **ACP2E-5375**: corrige el problema en el que las actualizaciones simultáneas a suscripciones para la misma tabla de base de datos pueden fallar con un interbloqueo de base de datos o un error *déclencheur ya existe*.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: corrige el problema en el cual la vista previa de una plantilla de correo electrónico con variables genera un error.
 1. **ACP2E-5390**: soluciona problemas con la administración de URL de categorías, incluidas rutas de URL de vista de tienda obsoletas después de cambios en la clave de URL, actualizaciones incorrectas de la ruta de URL al restablecer las claves de URL a **[!UICONTROL Use Default Value]**, errores al mover categorías en tiendas con un gran número de reescrituras de URL y fallos en los cálculos de las rutas de URL para las categorías movidas y sus subcategorías.
