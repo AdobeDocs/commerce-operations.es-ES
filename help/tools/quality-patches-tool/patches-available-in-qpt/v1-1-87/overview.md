@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 624acd40ee824e852a0a1418675a35197567bafc
+source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -69,9 +69,9 @@ QPT v1.1.87 incluye los siguientes parches:
 1. **AC-17867**: corrige el problema por el que las configuraciones de caché heredadas de [!DNL Redis], [!DNL Valkey], archivo y L1/L2 dejan de funcionar después de actualizar a Adobe Commerce 2.4.9.
 1. **ACP2E-5167**: corrige el problema en el que el indizador [!DNL Customer Grid] se invalida durante la implementación incluso cuando su configuración no ha cambiado, lo que desencadena un reíndice completo innecesario.
 1. **ACP2E-5252**: corrige el problema en el que guardar un producto para una vista de tienda específica como usuario administrador con permisos limitados puede deshabilitar el producto, aunque su estado esté configurado en el ámbito global y no se haya cambiado.
-1. **ACP2E-5257**: soluciona el problema de que agregar un producto al carro de compras es lento para los clientes que usan catálogos compartidos, especialmente en tiendas con catálogos de productos grandes o con muchas asignaciones de catálogos compartidos.
+1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: soluciona el problema de que agregar un producto al carro de compras es lento para los clientes que usan catálogos compartidos, especialmente en tiendas con catálogos de productos grandes o con muchas asignaciones de catálogos compartidos.
 1. **ACP2E-5278**: corrige el problema en el que falla la exportación de conjuntos de datos grandes para [!DNL Advanced Reporting].
-1. **ACP2E-5305**: corrige el problema en el que aparece un error de obsolescencia de PHP 8.5 al crear o editar una tasa de impuestos.
+1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: corrige el problema en el que aparece un error de obsolescencia de PHP 8.5 al crear o editar una tasa de impuestos.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: corrige el problema en el que una actualización parcial de la cuenta del cliente a través de la API restablece los atributos del cliente con valores predeterminados, incluso cuando esos atributos no están incluidos en la solicitud.
 1. **ACP2E-5346**: corrige el problema en el que la mutación de GraphQL `updateCustomerV2` tarda más en responder a medida que aumenta el recuento de direcciones guardadas de un cliente, incluso cuando la actualización solo cambia un campo de cuenta.
 1. **ACP2E-5367**: corrige el problema en el que los visitantes invitados que coinciden con un segmento de clientes causan una fragmentación de **[!UICONTROL Full Page Cache]** innecesaria.
