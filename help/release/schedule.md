@@ -1,6 +1,6 @@
 ---
 title: Programación de lanzamiento del parche
-description: Descubra cuándo planea Adobe lanzar parches de seguridad mensuales, correcciones de seguridad aisladas y otros parches para cada línea de versión de Adobe Commerce admitida.
+description: Descubra cuándo planea Adobe lanzar parches de seguridad mensuales, correcciones de seguridad críticas aisladas y otros parches para cada línea de versión de Adobe Commerce admitida.
 exl-id: ae1e09cd-966f-44a3-9e4d-b90bb838429d
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: c5e6aef5f744a04cbdfc0e7373150e1161875c45
+source-git-commit: 9fc4df3f46ed65affd2994085f784a795bd3b35d
 workflow-type: tm+mt
-source-wordcount: '1000'
+source-wordcount: '1027'
 ht-degree: 3%
 ---
 
@@ -85,22 +85,22 @@ Consulte los siguientes calendarios para obtener más información. Las versione
 
 +++Ver el calendario de 2027 como una tabla
 
-Es posible que se publiquen correcciones de seguridad críticas aisladas todos los meses de enero a octubre para las líneas de versión de soporte estándar o extendido.
+Las correcciones de seguridad críticas aisladas se pueden publicar cuando corresponda para líneas de versión en soporte estándar o extendido.
 
-| Fecha de lanzamiento | Versión | Parches de seguridad | Parches de seguridad aislados |
-| --- | --- | --- | --- |
-| Enero de 12 | Ninguno | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 |
-| 8 de febrero | Ninguno | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 |
-| Marzo de 9 | Ninguno | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 |
-| Abril de 13 | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 |
-| Mayo de 11 | Ninguno | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 |
-| 8 de junio | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | Ninguno |
-| Julio de 13 | Ninguno | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | Ninguno |
-| 10 de agosto | Ninguno | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | Ninguno |
-| 14 de septiembre | Ninguno | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | Ninguno |
-| 12 de octubre | Ninguno | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | Ninguno |
-| Noviembre de 9 | | Ninguno | Ninguno |
-| 14 de diciembre | | Ninguno | Ninguno |
+| Fecha de lanzamiento | Versión | Parches de seguridad | Parches de seguridad aislados | Correcciones de seguridad críticas aisladas |
+| --- | --- | --- | --- | --- |
+| Enero de 12 | Ninguno | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 | Si procede |
+| 8 de febrero | Ninguno | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 | Si procede |
+| Marzo de 9 | Ninguno | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 | Si procede |
+| Abril de 13 | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 | Si procede |
+| Mayo de 11 | Ninguno | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 | Si procede |
+| 8 de junio | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | Ninguno | Si procede |
+| Julio de 13 | Ninguno | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | Ninguno | Si procede |
+| 10 de agosto | Ninguno | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | Ninguno | Si procede |
+| 14 de septiembre | Ninguno | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | Ninguno | Si procede |
+| 12 de octubre | Ninguno | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | Ninguno | Si procede |
+| Noviembre de 9 | Ninguno | Ninguno | Ninguno | Si procede |
+| 14 de diciembre | Ninguno | Ninguno | Ninguno | Si procede |
 
 +++
 
