@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 804108491f78be04dcd4d027c46be35701959c6f
+source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '755'
 ht-degree: 0%
 ---
 # Información general: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -71,9 +71,9 @@ QPT v1.1.87 incluye los siguientes parches:
 1. **ACP2E-5252**: corrige el problema en el que guardar un producto para una vista de tienda específica como usuario administrador con permisos limitados puede deshabilitar el producto, aunque su estado esté configurado en el ámbito global y no se haya cambiado.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: soluciona el problema de que agregar un producto al carro de compras es lento para los clientes que usan catálogos compartidos, especialmente en tiendas con catálogos de productos grandes o con muchas asignaciones de catálogos compartidos.
 1. **ACP2E-5278**: corrige el problema en el que falla la exportación de conjuntos de datos grandes para [!DNL Advanced Reporting].
+1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**: corrige el problema en el que la mutación de GraphQL updateCustomerV2 tarda más en responder a medida que aumenta el recuento de direcciones guardadas de un cliente, incluso cuando la actualización solo cambia un campo de cuenta.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: corrige el problema en el que aparece un error de obsolescencia de PHP 8.5 al crear o editar una tasa de impuestos.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: corrige el problema en el que una actualización parcial de la cuenta del cliente a través de la API restablece los atributos del cliente con valores predeterminados, incluso cuando esos atributos no están incluidos en la solicitud.
-1. **ACP2E-5346**: corrige el problema en el que la mutación de GraphQL `updateCustomerV2` tarda más en responder a medida que aumenta el recuento de direcciones guardadas de un cliente, incluso cuando la actualización solo cambia un campo de cuenta.
 1. **ACP2E-5367**: corrige el problema en el que los visitantes invitados que coinciden con un segmento de clientes causan una fragmentación de **[!UICONTROL Full Page Cache]** innecesaria.
 1. **ACP2E-5375**: corrige el problema en el que las actualizaciones simultáneas a suscripciones para la misma tabla de base de datos pueden fallar con un interbloqueo de base de datos o un error *déclencheur ya existe*.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: corrige el problema en el cual la vista previa de una plantilla de correo electrónico con variables genera un error.
@@ -81,7 +81,7 @@ QPT v1.1.87 incluye los siguientes parches:
 1. **ACP2E-5326**: soluciona el problema que causaba que, al revertir la clave de URL de una categoría principal a su valor predeterminado para una vista de tienda, se anularan las rutas de URL de subcategoría, incluso cuando coincidieran con los valores utilizados para todas las vistas de tienda, a menos que una subcategoría tuviera su propia anulación de clave de URL.
 1. **ACP2E-5411**: corrige el problema en el que los tokens de acceso activos de un usuario de la compañía se revocan inesperadamente al guardar la información de su cuenta.
 1. **ACP2E-5441**: corrige el problema en el que los precios de los productos GraphQL se devuelven sin impuestos cuando **[!UICONTROL Display Product Prices in Catalog]** y **[!UICONTROL Display Shipping Amount]** están establecidos en `Including Tax`.
-1. **ACP2E-5457**: corrige el problema en el cual los clientes no pueden completar el cierre de compra de productos cuando **[!UICONTROL Manage Stock]** está deshabilitado durante el procesamiento simultáneo de pedidos.
+1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: corrige el problema en el cual los clientes no pueden completar el cierre de compra de productos cuando **[!UICONTROL Manage Stock]** está deshabilitado durante el procesamiento simultáneo de pedidos.
 1. **ACP2E-5477**: corrige el problema en el que la actualización de un catálogo compartido puede provocar un tiempo de espera de bloqueo mientras los permisos de categoría se procesan simultáneamente.
 1. **ACP2E-5496**: corrige el problema en el que el cierre de compra muestra la tarifa de envío original en lugar del importe de envío negociado de 0,00 $ en el resumen del pedido para una oferta negociable.
 1. **ACP2E-5498**: corrige el problema en el que las solicitudes de GraphQL para establecer direcciones de facturación o envío en un carro de compras se rechazan cuando se omite el número de teléfono, incluso cuando **[!UICONTROL Show Telephone]** se establece en `Optional`.
