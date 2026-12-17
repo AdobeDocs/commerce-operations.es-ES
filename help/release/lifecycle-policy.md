@@ -3,7 +3,7 @@ title: Directiva de ciclo vital de software
 description: Obtenga información acerca de la compatibilidad estándar de Adobe Commerce, la compatibilidad ampliada y el período transitorio de solo seguridad, con fechas de fin de soporte para cada línea de versión.
 exl-id: 9ee4ecc8-d893-412a-a605-5a8606a1b9a9
 nudge: true
-last-update: 2026-12-09
+last-update: 2026-12-15
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -15,9 +15,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 5c11323fedae3b7343996f93cd250398476c16a3
+source-git-commit: d22c483644bb746412e7b05d2589dee4d48f2ce9
 workflow-type: tm+mt
-source-wordcount: '1557'
+source-wordcount: '1589'
 ht-degree: 0%
 ---
 
@@ -31,15 +31,15 @@ Adobe no proporciona correcciones de seguridad y calidad para servicios de terce
 
 El periodo de soporte estándar de tres años a partir de la fecha de disponibilidad general (GA). El soporte estándar incluye correcciones de calidad, parches de seguridad y soporte total de Adobe Commerce on-call.
 
-- **Correcciones de calidad**: los clientes pueden obtener acceso a las correcciones de calidad poniéndose en contacto con el [Soporte técnico de Adobe Commerce](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) o a través del servicio de autoservicio [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es).
+- **Correcciones de calidad**: los clientes pueden obtener acceso a las correcciones de calidad poniéndose en contacto con el [Soporte técnico de Adobe Commerce](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) o a través del servicio de autoservicio [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html).
 
-- **Correcciones de seguridad**: Adobe proporciona correcciones de seguridad mediante [parches de seguridad](versioning-policy.md#security-patch-release) acumulativos durante el período de compatibilidad de tres años. Para las vulnerabilidades con una puntuación de 9,0 o superior en el Sistema común de puntuación de vulnerabilidades (CVSS), Adobe también publica [correcciones de seguridad críticas aisladas](versioning-policy.md#isolated-critical-security-fix) opcionales.
+- **Correcciones de seguridad**: Adobe proporciona correcciones de seguridad mediante [parches de seguridad](versioning-policy.md#security-patch-release) acumulativos durante el período de compatibilidad de tres años. Para las vulnerabilidades críticas con una puntuación alta en el Sistema de puntuación de vulnerabilidades comunes (CVSS), Adobe también publica [correcciones de seguridad críticas aisladas](versioning-policy.md#isolated-critical-security-fix) opcionales.
 
 - **Revisiones**: para problemas de seguridad críticos, como vulnerabilidades de día cero, Adobe proporciona [revisiones](https://support.magento.com/hc/en-us/sections/360003869892-Known-issues-patches-attached-) para todos los clientes en una versión compatible, incluso si no se encuentran en la última versión de revisión o parche de seguridad. Tenga en cuenta que una revisión no es exhaustiva y no aborda todos los problemas de seguridad que se resolverían al actualizar a la última versión.
 
 ## Compatibilidad ampliada
 
-- Adobe recomienda a los clientes que se actualicen lo antes posible. Sin embargo, para proporcionar una mayor flexibilidad para alinearse con los planes de actualización y las necesidades comerciales, Adobe ofrece un año de asistencia adicional sin coste adicional para los clientes de Adobe Commerce en las versiones 2.4.6 y 2.4.7. La extensión de soporte incluye parches de calidad y seguridad para la aplicación principal. La compatibilidad ampliada para las versiones de Adobe Commerce 2.4.4 y 2.4.5 finaliza en abril y agosto de 2026, según lo planificado.
+- Adobe recomienda a los clientes que se actualicen lo antes posible. Sin embargo, para proporcionar una mayor flexibilidad para alinearse con los planes de actualización y las necesidades comerciales, Adobe ofrece un año de asistencia adicional sin coste adicional para los clientes de Adobe Commerce en las versiones 2.4.6 y 2.4.7. La extensión de soporte incluye parches de calidad y seguridad para la aplicación principal. Adobe no proporciona correcciones de seguridad y calidad para servicios de terceros y dependencias de software durante este período. La compatibilidad ampliada para las versiones de Adobe Commerce 2.4.4 y 2.4.5 finaliza en abril y agosto de 2026, según lo planificado.
 
 >[!NOTE]
 >
@@ -50,11 +50,11 @@ El periodo de soporte estándar de tres años a partir de la fecha de disponibil
 Un período transitorio único y limitado en el tiempo disponible solo para las versiones 2.4.4, 2.4.5 cuya compatibilidad ampliada finalizó en 2025 o 2026, y 2.4.6 cuya compatibilidad ampliada finaliza el 31 de agosto de 2027. El periodo transitorio solo de seguridad proporciona correcciones de seguridad aisladas limitadas únicamente (sin correcciones de calidad) para 2.4.4 y 2.4.5, y parches -p de solo seguridad para 2.4.6.
 
 Para Adobe Commerce 2.4.6, este periodo se extiende desde el 1 de septiembre de 2027 hasta el 31 de mayo de 2028. Adobe continúa publicando `-p` parches de solo seguridad, como `2.4.6-p24`, `2.4.6-p25` y `2.4.6-p26`, sin nuevas correcciones de calidad. El Soporte de Adobe Commerce no proporciona correcciones para los errores funcionales escalados durante este periodo.
-
 Durante este período:
 
 - Adobe publica parches de seguridad aislados para 2.4.4 y 2.4.5, y `-p` parches de seguridad únicamente para 2.4.6.
 - Adobe no proporciona correcciones de calidad, [!DNL Quality Patches Tool] parches o asistencia de ingeniería a través del Soporte técnico de Adobe Commerce.
+- Adobe no proporciona correcciones de seguridad para servicios de terceros y dependencias de software durante este período.
 - No se garantiza el cumplimiento de PCI. Ver [fin de vida útil de PHP y cumplimiento de PCI](#php-end-of-life-and-pci-compliance).
 - Los parches de seguridad aislados solo están disponibles para los clientes de Adobe Commerce, no para Magento Open Source.
 
@@ -221,7 +221,7 @@ Si su versión se acerca a las fechas de fin de soporte o las supera, actúe aho
 - Puede acceder a las últimas funciones de Adobe: comercialización con tecnología de IA, arquitectura de tienda componible e integraciones nativas de Adobe Experience Cloud.
 - Se eliminan los ciclos de actualización recurrentes.
 
-Póngase en contacto con el equipo de su cuenta de Adobe para comenzar una evaluación de la migración. Consulte [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/es/docs/commerce/cloud-service/overview) para obtener información general del producto.
+Póngase en contacto con el equipo de su cuenta de Adobe para comenzar una evaluación de la migración. Consulte [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/overview) para obtener información general del producto.
 
 ### Ruta alternativa: actualización a una versión compatible de Adobe Commerce en la nube o local
 
