@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 81004b66138185cccf07fd502a770cd30f33e9ad
 workflow-type: tm+mt
-source-wordcount: '349'
+source-wordcount: '390'
 ht-degree: 0%
 ---
 # Información general de guía
@@ -32,9 +32,11 @@ Esta guía está dirigida a administradores e ingenieros de software de Adobe Co
 
 Puede usar el(la) [!DNL Upgrade Compatibility Tool] mediante:
 
-- Como herramienta independiente [interfaz de línea de comandos](../upgrade-compatibility-tool/run.md). Para obtener la lista completa de comandos disponibles, vea la referencia [`bin/uct` &#x200B;](../../tools/reference/uct.md).
+- Como herramienta independiente [interfaz de línea de comandos](../upgrade-compatibility-tool/run.md). Para obtener la lista completa de comandos disponibles, vea la referencia [`bin/uct` ](../../tools/reference/uct.md).
 - Integrando [!DNL Upgrade Compatibility Tool] con [[!DNL Site-Wide Analysis Tool]](../upgrade-compatibility-tool/integrate-analysis-tool.md).
 - Una configuración de ejecución dentro del [complemento Magento PHPStorm](../upgrade-compatibility-tool/run-configuration-phpstorm-plugin.md).
+
+Para realizar actualizaciones guiadas por IA de Adobe Commerce en la infraestructura en la nube (PaaS), use [Commerce Upgrade Toolkit](../commerce-upgrade-toolkit/overview.md), disponible actualmente en versión beta. El kit de herramientas utiliza los resultados de [!DNL Upgrade Compatibility Tool] (UCT) para admitir la evaluación de la actualización, la planificación y los cambios aprobados por el desarrollador. Complementa a la UCT en lugar de reemplazarla.
 
 ## Flujo de trabajo
 
@@ -46,7 +48,7 @@ El diagrama siguiente muestra los posibles flujos de trabajo al ejecutar [!DNL U
 
 Vea este vídeo para obtener más información acerca de [!DNL Upgrade Compatibility Tool]:
 
->[!VIDEO](https://video.tv.adobe.com/v/344382?captions=spa&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/341245?quality=12)
 
 ## Ayudar a mejorar [!DNL Upgrade Compatibility Tool]
 
