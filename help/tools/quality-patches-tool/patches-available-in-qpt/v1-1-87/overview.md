@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9036782395d776f6dcb60155b34b736c2376f62b
+source-git-commit: 2d67f866dc43ad4f7f76f804869c38b5a95c9f65
 workflow-type: tm+mt
 source-wordcount: '757'
 ht-degree: 0%
@@ -77,7 +77,7 @@ QPT v1.1.87 incluye los siguientes parches:
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: corrige el problema en el que una actualización parcial de la cuenta del cliente a través de la API restablece los atributos del cliente con valores predeterminados, incluso cuando esos atributos no están incluidos en la solicitud.
 1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**: corrige un problema en el cual los visitantes invitados que coinciden con un segmento de cliente provocaban una fragmentación innecesaria de la caché de páginas completas.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: corrige el problema en el cual la vista previa de una plantilla de correo electrónico con variables genera un error.
-1. **ACP2E-5390**: soluciona problemas con la administración de URL de categorías, incluidas rutas de URL de vista de tienda obsoletas después de cambios en la clave de URL, actualizaciones incorrectas de la ruta de URL al restablecer las claves de URL a **[!UICONTROL Use Default Value]**, errores al mover categorías en tiendas con un gran número de reescrituras de URL y fallos en los cálculos de las rutas de URL para las categorías movidas y sus subcategorías.
+1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**: soluciona problemas con la administración de URL de categorías, incluidas rutas de URL de vista de tienda obsoletas después de cambios en la clave de URL, actualizaciones incorrectas de la ruta de URL al restablecer las claves de URL a **[!UICONTROL Use Default Value]**, errores al mover categorías en tiendas con un gran número de reescrituras de URL y fallos en los cálculos de las rutas de URL para las categorías movidas y sus subcategorías.
 1. **ACP2E-5326**: soluciona el problema que causaba que, al revertir la clave de URL de una categoría principal a su valor predeterminado para una vista de tienda, se anularan las rutas de URL de subcategoría, incluso cuando coincidieran con los valores utilizados para todas las vistas de tienda, a menos que una subcategoría tuviera su propia anulación de clave de URL.
 1. **ACP2E-5411**: corrige el problema en el que los tokens de acceso activos de un usuario de la compañía se revocan inesperadamente al guardar la información de su cuenta.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: corrige el problema en el que los precios de los productos GraphQL se devuelven sin impuestos cuando **[!UICONTROL Display Product Prices in Catalog]** y **[!UICONTROL Display Shipping Amount]** están establecidos en `Including Tax`.
