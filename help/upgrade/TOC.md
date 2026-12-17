@@ -59,4 +59,4 @@ ht-degree: 5%
 - Recursos {#resources}
   - [Lectura recomendada](resources/recommended-reading.md)
   - [Modernización de la plataforma con Adobe Commerce](resources/recommended-upgrade-paths.md)
-- [Volver a Guías operativas](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)
+- [Volver a Guías operativas](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=es)

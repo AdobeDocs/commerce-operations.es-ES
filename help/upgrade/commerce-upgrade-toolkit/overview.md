@@ -97,4 +97,4 @@ Si el descubrimiento en vivo aún no está aprobado o disponible, `/upgrade-hop`
 - [Guía de configuración de Toolkit](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md)
 - [Informar de un problema de conjunto de herramientas](https://github.com/adobe/commerce-upgrade-toolkit/issues)
 
-No incluya código de cliente, credenciales, datos personales ni material confidencial en los problemas públicos. Informar de vulnerabilidades sospechosas a través del [canal de informes de seguridad de Adobe](https://helpx.adobe.com/security/alertus.html).
+No incluya código de cliente, credenciales, datos personales ni material confidencial en los problemas públicos. Informar de vulnerabilidades sospechosas a través del [canal de informes de seguridad de Adobe](https://helpx.adobe.com/es/security/alertus.html).

@@ -109,4 +109,4 @@ Para las instalaciones conservadas y la limpieza heredada interrumpida, siga las
 
 Informar sobre problemas reproducibles y no confidenciales del kit de herramientas en el [repositorio del kit de herramientas](https://github.com/adobe/commerce-upgrade-toolkit/issues). Incluya la versión del kit de herramientas, el agente de codificación, el sistema operativo dentro del shell de desarrollo, las versiones de tiempo de ejecución y una descripción saneada del paso con error.
 
-No adjunte orígenes de clientes, capturas sin procesar, secretos ni configuraciones confidenciales. Usar [canal de informes de seguridad de Adobe](https://helpx.adobe.com/security/alertus.html) para detectar vulnerabilidades sospechosas.
+No adjunte orígenes de clientes, capturas sin procesar, secretos ni configuraciones confidenciales. Usar [canal de informes de seguridad de Adobe](https://helpx.adobe.com/es/security/alertus.html) para detectar vulnerabilidades sospechosas.
