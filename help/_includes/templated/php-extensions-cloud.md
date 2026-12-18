@@ -3,7 +3,6 @@ source-git-commit: ad378db06a034877b456c2cc2bdf491e40dc2258
 workflow-type: tm+mt
 source-wordcount: '96'
 ht-degree: 0%
-
 ---
 # Extensiones de PHP para la nube
 
@@ -33,15 +32,15 @@ ht-degree: 0%
                 intl<br>
                 libxml<br>
                 mysqli<br>
-                opcache<br>
+                opaco<br>
                 pcntl<br>
                 pdo_mysql<br>
                 Reflexión<br>
                 jabón<br>
-                sockets<br>
+                enchufes<br>
                 SPL<br>
-                estándar<br>
-                hinchado<br>
+                standard<br>
+                hincharse<br>
                 sysvmsg<br>
                 sysvsem<br>
                 sysvshm<br>
@@ -50,7 +49,7 @@ ht-degree: 0%
             </td>
             <td>
                 ctype<br>
-                curl<br>
+                rizar<br>
                 fecha<br>
                 dba<br>
                 dom<br>
@@ -60,16 +59,16 @@ ht-degree: 0%
                 hash<br>
                 iconv<br>
                 json<br>
-                mbstring<br>
+                mstring<br>
                 mysqlnd<br>
                 openssl<br>
                 pcre<br>
-                pdo<br>
+                dop<br>
                 pdo_sqlite<br>
                 phar<br>
                 posix<br>
                 readline<br>
-                session<br>
+                sesión<br>
                 sqlite3<br>
                 tokenizador<br>
                 xml<br>
@@ -79,7 +78,7 @@ ht-degree: 0%
             <td>
                 geoip<br>
                 gmp<br>
-                igbinary<br>
+                igbinario<br>
                 imagick<br>
                 imap<br>
                 ldap<br>
@@ -90,11 +89,11 @@ ht-degree: 0%
                 oauth<br>
                 pdo_mysql<br>
                 propro<br>
-                pdeletrear<br>
+                hechizo<br>
                 gráfico<br>
                 volver a codificar<br>
                 redis<br>
-                sockets de shmop<br>
+                enchufes de chispa<br>
                 sodio<br>
                 ssh2<br>
                 ordenado<br>
