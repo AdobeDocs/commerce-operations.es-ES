@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
+source-git-commit: 4581d847111c1453ea0b7cb6c0611e07e4f2030c
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '756'
 ht-degree: 0%
 ---
 # Información general: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -83,7 +83,7 @@ QPT v1.1.87 incluye los siguientes parches:
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: corrige el problema en el que los precios de los productos GraphQL se devuelven sin impuestos cuando **[!UICONTROL Display Product Prices in Catalog]** y **[!UICONTROL Display Shipping Amount]** están establecidos en `Including Tax`.
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**: corrige el problema en el cual la actualización de un catálogo compartido puede provocar un tiempo de espera de bloqueo mientras los permisos de categoría se procesan simultáneamente.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: corrige el problema en el cual los clientes no pueden completar el cierre de compra de productos cuando **[!UICONTROL Manage Stock]** está deshabilitado durante el procesamiento simultáneo de pedidos.
-1. **ACP2E-5496**: corrige el problema en el que el cierre de compra muestra la tarifa de envío original en lugar del importe de envío negociado de 0,00 $ en el resumen del pedido para una oferta negociable.
+1. **[ACP2E-5496](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)**: corrige el problema en el que el cierre de compra muestra la tarifa de envío original en lugar del importe de envío negociado de 0,00 $ en **[!UICONTROL Order Summary]** para una oferta negociable.
 1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**: corrige el problema en el que las solicitudes de GraphQL para establecer direcciones de facturación o envío en un carro de compras se rechazan cuando se omite el número de teléfono, incluso cuando **[!UICONTROL Show Telephone]** está establecido en *Opcional*.
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: corrige el problema en el que se produce un error al cambiar un indizador de **[!UICONTROL Update on Save]** a **[!UICONTROL Update by Schedule]** y se indica que falta una tabla de registro de cambios necesaria.
 1. **ACP2E-5522**: corrige el problema en el que la mutación de GraphQL `updateCustomerV2` no guarda valores de atributo personalizados de cliente para clientes en sitios web no predeterminados cuando el encabezado `X-Adobe-Company` se incluye en la solicitud.
