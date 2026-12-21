@@ -6,4 +6,4 @@ ht-degree: 0%
 ---
 >[!NOTE]
 >
->La aplicabilidad del parche puede cambiar con las versiones más recientes de [!DNL Quality Patches Tool]. Antes de aplicar esta revisión, actualice el paquete `magento/quality-patches` a la última versión disponible y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar revisiones](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html). Utilice el ID del parche como palabra clave de búsqueda para confirmar las últimas versiones aplicables y si este parche se ha sustituido.
+>La aplicabilidad del parche puede cambiar con las versiones más recientes de [!DNL Quality Patches Tool]. Antes de aplicar esta revisión, actualice el paquete `magento/quality-patches` a la última versión disponible y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar revisiones](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID del parche como palabra clave de búsqueda para confirmar las últimas versiones aplicables y si este parche se ha sustituido.
