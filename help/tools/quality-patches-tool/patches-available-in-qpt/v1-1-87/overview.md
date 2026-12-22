@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
+source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '768'
 ht-degree: 0%
 ---
 # Información general: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -79,7 +79,7 @@ QPT v1.1.87 incluye los siguientes parches:
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: corrige el problema en el cual la vista previa de una plantilla de correo electrónico con variables genera un error.
 1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**: soluciona problemas con la administración de URL de categorías, incluidas rutas de URL de vista de tienda obsoletas después de cambios en la clave de URL, actualizaciones incorrectas de la ruta de URL al restablecer las claves de URL a **[!UICONTROL Use Default Value]**, errores al mover categorías en tiendas con un gran número de reescrituras de URL y fallos en los cálculos de las rutas de URL para las categorías movidas y sus subcategorías.
 1. **ACP2E-5326**: soluciona el problema que causaba que, al revertir la clave de URL de una categoría principal a su valor predeterminado para una vista de tienda, se anularan las rutas de URL de subcategoría, incluso cuando coincidieran con los valores utilizados para todas las vistas de tienda, a menos que una subcategoría tuviera su propia anulación de clave de URL.
-1. **ACP2E-5411**: corrige el problema en el que los tokens de acceso activos de un usuario de la compañía se revocan inesperadamente al guardar la información de su cuenta.
+1. **[ACP2E-5411](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)**: corrige el problema por el cual guardar la información de cuenta de un cliente que no está asignado a una compañía revoca inesperadamente los tokens de acceso activos del cliente en un sitio web B2B.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: corrige el problema en el que los precios de los productos GraphQL se devuelven sin impuestos cuando **[!UICONTROL Display Product Prices in Catalog]** y **[!UICONTROL Display Shipping Amount]** están establecidos en `Including Tax`.
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**: corrige el problema en el cual la actualización de un catálogo compartido puede provocar un tiempo de espera de bloqueo mientras los permisos de categoría se procesan simultáneamente.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: corrige el problema en el cual los clientes no pueden completar el cierre de compra de productos cuando **[!UICONTROL Manage Stock]** está deshabilitado durante el procesamiento simultáneo de pedidos.
