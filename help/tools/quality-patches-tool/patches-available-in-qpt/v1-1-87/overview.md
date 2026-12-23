@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
+source-git-commit: 66bbbc74aacce94657475038712ec07d19b6bc08
 workflow-type: tm+mt
 source-wordcount: '768'
 ht-degree: 0%
@@ -66,7 +66,7 @@ Esta subsección proporciona una descripción detallada de los problemas corregi
 
 QPT v1.1.87 incluye los siguientes parches:
 
-1. **AC-17867**: corrige el problema por el que las configuraciones de caché heredadas de [!DNL Redis], [!DNL Valkey], archivo y L1/L2 dejan de funcionar después de actualizar a Adobe Commerce 2.4.9.
+1. **[AC-17867](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)**: corrige el problema por el que las configuraciones de caché heredadas de [!DNL Redis], [!DNL Valkey], archivo y L1/L2 dejan de funcionar después de actualizar a Adobe Commerce 2.4.9.
 1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**: corrige el problema en el cual falla la exportación de conjuntos de datos grandes para informes avanzados.
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**: corrige el problema en el que el indizador [!DNL Customer Grid] se invalida durante la implementación incluso cuando su configuración no ha cambiado, lo que desencadena un reíndice completo innecesario.
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**: corrige el problema en el que guardar un producto para una vista de tienda específica como usuario administrador con permisos limitados puede deshabilitar el producto, aunque su estado esté configurado en el ámbito **[!UICONTROL Global]** y no se haya cambiado.
