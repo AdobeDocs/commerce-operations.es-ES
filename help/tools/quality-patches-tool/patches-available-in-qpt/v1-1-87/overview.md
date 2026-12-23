@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2ec09b6aa5e5499b4867d0f1eedf9b91bbc78c2c
+source-git-commit: 454e2b0535f57e49bc93f769ad9775078dc291b9
 workflow-type: tm+mt
 source-wordcount: '762'
 ht-degree: 0%
@@ -90,7 +90,7 @@ QPT v1.1.87 incluye los siguientes parches:
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**: corrige el problema en el cual las operaciones del carro de compras de GraphQL responden lentamente en tiendas que tienen muchos segmentos de clientes y descuentos de reglas de precios de carro de compras basados en segmentos de clientes, y no se actualizan cuando se agregan o eliminan productos calificados del carro de compras.
 1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**: corrige el problema en el que las comillas persistentes caducadas no se borran cuando se ejecuta el trabajo cron de `persistent_clear_expired`.
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: corrige el problema en el que una regla de precio de catálogo reduce el precio de un producto a cero cuando un atributo de producto está explícitamente vacío para una vista de tienda.
-1. **ACP2E-5550**: corrige el problema en el cual las variantes de productos configurables no reciben todos los descuentos de reglas de precios de catálogo coincidentes cuando las reglas tienen prioridades iguales.
+1. **[ACP2E-5550](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)**: corrige el problema en el cual las variantes de productos configurables no reciben todos los descuentos de reglas de precios de catálogo coincidentes cuando las reglas tienen prioridades iguales.
 1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**: corrige el problema por el que algunas reservas de inventario no se borran cuando se produce un error durante la realización de un pedido.
 1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)**: corrige el problema en el cual los productos que no están asignados al sitio web actual se pueden agregar al carro de compras y comprar.
 
