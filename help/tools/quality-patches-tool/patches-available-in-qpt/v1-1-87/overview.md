@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 454e2b0535f57e49bc93f769ad9775078dc291b9
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
 source-wordcount: '762'
 ht-degree: 0%
@@ -86,7 +86,7 @@ QPT v1.1.87 incluye los siguientes parches:
 1. **[ACP2E-5496](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)**: corrige el problema en el que el cierre de compra muestra la tarifa de envío original en lugar del importe de envío negociado de 0,00 $ en **[!UICONTROL Order Summary]** para una oferta negociable.
 1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**: corrige el problema en el que las solicitudes de GraphQL para establecer direcciones de facturación o envío en un carro de compras se rechazan cuando se omite el número de teléfono, incluso cuando **[!UICONTROL Show Telephone]** está establecido en *Opcional*.
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: corrige el problema en el que se produce un error al cambiar un indizador de **[!UICONTROL Update on Save]** a **[!UICONTROL Update by Schedule]** y se indica que falta una tabla de registro de cambios necesaria.
-1. **ACP2E-5522**: corrige el problema en el que la mutación de GraphQL `updateCustomerV2` no guarda valores de atributo personalizados de cliente para clientes en sitios web no predeterminados cuando el encabezado `X-Adobe-Company` se incluye en la solicitud.
+1. **[ACP2E-5522](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)**: corrige el problema en el que la mutación de GraphQL `updateCustomerV2` no guarda valores de atributo personalizados de cliente para clientes en sitios web no predeterminados cuando el encabezado `X-Adobe-Company` se incluye en la solicitud.
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**: corrige el problema en el cual las operaciones del carro de compras de GraphQL responden lentamente en tiendas que tienen muchos segmentos de clientes y descuentos de reglas de precios de carro de compras basados en segmentos de clientes, y no se actualizan cuando se agregan o eliminan productos calificados del carro de compras.
 1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**: corrige el problema en el que las comillas persistentes caducadas no se borran cuando se ejecuta el trabajo cron de `persistent_clear_expired`.
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: corrige el problema en el que una regla de precio de catálogo reduce el precio de un producto a cero cuando un atributo de producto está explícitamente vacío para una vista de tienda.
