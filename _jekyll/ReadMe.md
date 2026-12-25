@@ -1,7 +1,7 @@
 ---
-source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
+source-git-commit: 8c2adee2e55901fbdd48a972d9df42b0939c3612
 workflow-type: tm+mt
-source-wordcount: '1014'
+source-wordcount: '1032'
 ht-degree: 0%
 ---
 # Información general
@@ -86,7 +86,7 @@ La tarea coincide con `Feedback` como un valor Type completo separado por comas,
 
 Las filas, duplicados, encabezados de proyecto de texto sin formato, frases de origen cuando están presentes y el orden de proyecto y fila no cambiarán. Se omiten los proyectos sin entradas coincidentes. Si nada coincide, la salida contiene un mensaje general sin comentarios.
 
-La entrada ya debe existir. Ejecute `bundle exec rake whatsnew_consolidated` por separado cuando desee actualizarlo. La tarea de comentarios no obtiene contenido remoto, lee la configuración del proyecto ni regenera su entrada.
+La entrada ya debe existir y utilizar la codificación UTF-8. La tarea lo lee explícitamente como UTF-8, independientemente de la codificación predeterminada de Ruby. Ejecute `bundle exec rake whatsnew_consolidated` por separado cuando desee actualizarlo. La tarea de comentarios no obtiene contenido remoto, lee la configuración del proyecto ni regenera su entrada.
 
 La entrada faltante o mal formada falla en la tarea sin reemplazar una inclusión filtrada existente. El archivo de entrada nunca se modifica y la salida filtrada se publica automáticamente.
 

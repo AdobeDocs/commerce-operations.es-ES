@@ -4,9 +4,9 @@ user-guide-description: Obtenga información sobre las distintas herramientas qu
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
-source-wordcount: '11876'
+source-wordcount: '12147'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,25 @@ ht-degree: 0%
       - [ACP2E-5050: Al visualizar o guardar la RMA en el administrador, no se muestra el número de RMA en el informe Registros de acciones](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - Versión 1.1.87 {#v1-1-87}
       - [Información general:  [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5522: La mutación de GraphQL updateCustomerV2 no guarda atributos personalizados en sitios web no predeterminados con el encabezado X-Adobe-Company](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)
+      - [ACP2E-5550: Las variantes de productos configurables no coinciden con los descuentos de las reglas de precios de catálogo cuando las reglas tienen prioridades iguales](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)
+      - [ACP2E-5326: Las rutas de URL de subcategoría permanecen anuladas después de restablecer la categoría principal [!UICONTROL URL Key] a [!UICONTROL Use Default Value]](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)
+      - [AC-17867: Compatibilidad con versiones anteriores de la caché de Symfony L2](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)
+      - [ACP2E-5411: Tokens de acceso de cliente revocados al guardar información de cuenta cuando la empresa está habilitada](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)
+      - [ACP2E-5278: No se pueden exportar grandes conjuntos de datos desde informes avanzados](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)
+      - [ACP2E-5496: Pago y envío muestra la tarifa de envío original en lugar de 0,00 $ negociados para el presupuesto negociable](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
+      - [ACP2E-5498: Solicitudes de dirección de GraphQL rechazadas sin número de teléfono cuando Mostrar teléfono es opcional](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
+      - [ACP2E-5390: Problemas de administración de URL de categorías con cambios de clave de URL y categorías de movimiento en tiendas con muchas reescrituras de URL](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
+      - [ACP2E-3493: Comillas persistentes caducadas no borradas por el trabajo cron persistent_clear_expire](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
+      - [ACP2E-5252: El estado del producto cambia inesperadamente cuando el usuario administrador restringido guarda los cambios de la vista de la tienda](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)
+      - [ACP2E-5375: Interbloqueo de la base de datos o error &quot;El déclencheur ya existe&quot; en las actualizaciones de suscripción simultáneas](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)
+      - [ACP2E-5240: Las reservas de inventario no se borran tras producirse un error durante la realización del pedido](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)
+      - [ACP2E-5441: Precios de productos GraphQL devueltos sin impuestos cuando se muestran los precios de catálogo y envío.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)
+      - [ACP2E-5532: Operaciones lentas del carro de compras de GraphQL con muchos segmentos de clientes y reglas de precios de carro basadas en segmentos](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)
+      - [ACP2E-5477: Bloquear el tiempo de espera al actualizar un catálogo compartido mientras los permisos de categoría se procesan simultáneamente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)
+      - [ACP2E-5547: La regla de precio de catálogo reduce el precio del producto a cero cuando el atributo está vacío para la vista de tienda](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)
+      - [ACP2E-5167: Los déclencheur del indexador de cuadrícula de cliente reindexan completamente la implementación cuando la configuración no cambia](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)
+      - [AC-15054: los productos no asignados al sitio web actual se pueden añadir al carro de compras y comprar](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)
       - [ACP2E-5367: Fragmentación de caché de páginas completas para visitantes invitados que coinciden con un segmento de cliente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
       - [ACP2E-5346: El tiempo de respuesta de la mutación de UpdateCustomerV2 aumenta con el recuento de direcciones de clientes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
       - [ACP2E-5457: La extracción falla con la gestión de stock desactivada durante el procesamiento simultáneo de pedidos](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)

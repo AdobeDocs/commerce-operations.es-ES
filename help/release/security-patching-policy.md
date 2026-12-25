@@ -33,9 +33,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
+source-git-commit: 714d4402be559dc59bb40662f1c014c6be2dea71
 workflow-type: tm+mt
-source-wordcount: '1173'
+source-wordcount: '1151'
 ht-degree: 0%
 ---
 # Política de parches de seguridad
@@ -57,7 +57,7 @@ Adobe Commerce 2.4.6 sigue recibiendo versiones de `-pN` solo de seguridad desde
 
 ## Correcciones de seguridad críticas aisladas
 
-A partir de enero de 2027, Adobe lanzará [correcciones de seguridad críticas aisladas](versioning-policy.md#isolated-critical-security-fix) mensualmente para las líneas de lanzamiento de soporte estándar o extendido cuando una vulnerabilidad tenga una puntuación CVSS de 9,0 o superior. La aplicación es opcional y la versión `-pN` correspondiente incluye cada corrección. No reemplazan la actualización a la última versión de `-pN`. Durante el período de transición solo de seguridad, Adobe Commerce 2.4.4 y 2.4.5 reciben parches de seguridad aislados en su lugar, mientras que 2.4.6 recibe versiones de `-pN` solo de seguridad.
+A partir de enero de 2027, Adobe lanzará [correcciones de seguridad críticas aisladas](versioning-policy.md#isolated-critical-security-fix) mensualmente para las líneas de lanzamiento de soporte estándar o extendido cuando una vulnerabilidad crítica tenga una puntuación CVSS alta. La aplicación es opcional y la versión `-pN` correspondiente incluye cada corrección. No reemplazan la actualización a la última versión de `-pN`. Durante el período transitorio de solo seguridad, Adobe Commerce 2.4.4 y 2.4.5 reciben parches de seguridad aislados en su lugar.
 
 ## Parches de seguridad aislados durante el período de transición de solo seguridad
 
@@ -113,7 +113,7 @@ No. A partir de enero de 2027, las líneas de versión de compatibilidad estánd
 
 ### ¿En qué se diferencian las correcciones de seguridad críticas aisladas de las revisiones de seguridad aisladas?
 
-A partir de enero de 2027, las correcciones de seguridad críticas aisladas proporcionarán correcciones opcionales de actualización única para líneas de versión estándar o extendidas, y la versión `-pN` correspondiente las incluirá. Se lanzarán solo para vulnerabilidades con una puntuación CVSS de 9,0 o superior. En virtud de esta directiva, los parches de seguridad aislados solo son válidos para Adobe Commerce 2.4.4 y 2.4.5 durante sus períodos transitorios de solo seguridad. Estas dos líneas de versión no reciben nuevas versiones de `-pN`. Adobe Commerce 2.4.6 recibe `-pN` solo de seguridad durante su período de transición en su lugar.
+A partir de enero de 2027, las correcciones de seguridad críticas aisladas proporcionarán correcciones opcionales de actualización única para líneas de versión estándar o extendidas, y la versión `-pN` correspondiente las incluirá. Se lanzarán solo para vulnerabilidades críticas con una puntuación CVSS alta. En virtud de esta directiva, los parches de seguridad aislados solo son válidos para Adobe Commerce 2.4.4 y 2.4.5 durante sus períodos transitorios de solo seguridad. Estas dos líneas de versión no reciben nuevas versiones de `-pN`.
 
 ### ¿Recibe cada línea de versión anterior parches de seguridad aislados?
 
