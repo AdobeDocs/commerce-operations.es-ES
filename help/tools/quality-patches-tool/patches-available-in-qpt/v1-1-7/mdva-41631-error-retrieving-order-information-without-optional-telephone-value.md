@@ -48,20 +48,20 @@ Los usuarios obtienen un error al recuperar la información del pedido sin el va
 1. Vaya a **Tienda** > **Configuración** > **Clientes** > **Configuración del cliente** > **Opciones de nombre y dirección** > **Mostrar teléfono** y establezca el número de teléfono como opcional.
 1. Realice un pedido con [!DNL GraphQL API] como cliente que inició sesión.
    * No configure el número de teléfono al configurar las direcciones de facturación y envío. Siga las instrucciones que se dan en [[!DNL GraphQL] Tutorial de cierre de compra](https://developer.adobe.com/commerce/webapi/graphql/tutorials/checkout/) en nuestra documentación para desarrolladores.
-1. Recupere el pedido utilizando la consulta [!DNL GraphQL] [`customerOrders` ](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/queries/orders/).
+1. Recupere el pedido utilizando la consulta [!DNL GraphQL] [`customerOrders` &#x200B;](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/queries/orders/).
 
 <pre>
 <code class="language-graphql">
-{
-  customer {
+&lbrace;
+  customer &lbrace;
     firstname
     lastname
     suffix
     email
 
-    orders(filter:{number:{eq:"000000001"}}){
-        items{
-          billing_address {
+    orders(filter:{number:{eq:"000000001"}&#x200B;})&lbrace;
+        items&lbrace;
+          billing_address &lbrace;
 firstname
 lastname
 street
@@ -71,8 +71,8 @@ region_id
 postcode
 telephone
 country_code
-}
-shipping_address {
+&rbrace;
+shipping_address &lbrace;
 firstname
 lastname
 street
@@ -82,11 +82,11 @@ region_id
 postcode
 telephone
 country_code
-}
-        }
-    }
-  }
-}
+&rbrace;
+        &rbrace;
+    &rbrace;
+  &rbrace;
+&rbrace;
 </code>
 </pre>
 
