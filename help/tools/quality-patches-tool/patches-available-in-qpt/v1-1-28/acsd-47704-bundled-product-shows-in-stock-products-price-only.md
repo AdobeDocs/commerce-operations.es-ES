@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '645'
+source-wordcount: '586'
 ht-degree: 2%
 ---
 # ACSD-47704: el producto agrupado muestra solo el precio de los productos en stock
@@ -47,9 +48,7 @@ El parche ACSD-47704 corrige el problema de que los precios de los segmentos de 
 
 * Adobe Commerce (todos los métodos de implementación) 2.3.7 - 2.4.6-p2
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -59,16 +58,16 @@ El precio de un producto agrupado con la asignación de precios dinámica activa
 
 1. Vaya al panel de administración de Commerce.
 1. Vaya a **[!UICONTROL CATALOG]** > **[!UICONTROL Products]** > **[!UICONTROL Add Product]** > **[!UICONTROL Bundle Product]**.
-1. Establezca **[!UICONTROL Dynamic Price]** en **[!UICONTROL Yes]**.
+1. Establezca **[UICONTROL Dynamic Price]** en **[!UICONTROL Yes]**.
 1. Elementos de paquete:
    * Establecer **[!UICONTROL Ship bundle items]** en **[!UICONTROL Together]**
-   * Seleccionar **[!UICONTROL Add Option]**
+   * Select **[!UICONTROL Add Option]**
      * **[!UICONTROL Title]** = o1
      * **[!UICONTROL Input type]** = **[!UICONTROL Dropdown]**
      * Marcar casilla de verificación requerida
      * Añada cualquier producto sencillo que esté en stock; por ejemplo, Bolsa de lona Joust SKU 24-MB01. Antes de añadir el producto, anota su precio: $34
    * Cantidad predeterminada: 1
-   * Seleccionar **[!UICONTROL Add Option]**
+   * Select **[!UICONTROL Add Option]**
      * **[!UICONTROL Option Title]** = o2
      * **[!UICONTROL Input type]** = **[!UICONTROL Dropdown]**
      * Marcar casilla de verificación requerida
@@ -98,7 +97,7 @@ Se ha calculado mal el precio del paquete de productos con la asignación de pre
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool].
-* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
+* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
 
 ## Lectura relacionada
 
@@ -108,4 +107,4 @@ Para obtener más información sobre [!DNL Quality Patches Tool], consulte:
 * [Compruebe si el parche está disponible para su problema de Adobe Commerce usando [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) en la guía [!UICONTROL Quality Patches Tool].
 
 
-Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es) en la guía [!DNL Quality Patches Tool].
+Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) en la guía [!DNL Quality Patches Tool].

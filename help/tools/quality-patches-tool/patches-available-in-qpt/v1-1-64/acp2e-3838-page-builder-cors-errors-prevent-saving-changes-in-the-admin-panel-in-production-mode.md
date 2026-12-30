@@ -1,17 +1,16 @@
 ---
-title: 'ACP2E-3838: [!DNL Page Builder] Los errores CORS impiden guardar los cambios en el panel de administración en el modo de producción'
-description: Aplique el parche ACP2E-3838 para corregir el problema de Adobe Commerce donde  [!DNL Page Builder] los errores CORS impiden guardar cambios en el panel de administración en el modo de producción.
+title: 'ACP2E-3838: [!DNL Page Builder] errores CORS impiden guardar cambios en el panel de administración en modo de producción'
+description: Aplique el parche ACP2E-3838 para corregir el problema de Adobe Commerce en el que [!DNL Page Builder] errores CORS impiden guardar cambios en el panel de administración en el modo de producción.
 feature: Page Builder, Page Content, Admin Workspace
 role: Admin, Developer
 exl-id: 0d590c0e-e21c-4553-a0a3-9332e22796f3
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '367'
+source-wordcount: '309'
 ht-degree: 0%
-
 ---
-
 # ACP2E-3838: [!DNL Page Builder] errores CORS impiden guardar cambios en el panel de administración en modo de producción
 
 El parche ACP2E-3838 corrige el problema en el que los errores CORS de [!DNL Page Builder] impiden guardar cambios en el panel de administración en el modo de producción. Esta revisión está disponible cuando está instalado [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.64. El ID del parche es ACP2E-3838. Este problema está programado para solucionarse en Adobe Commerce 2.4.8.
@@ -26,9 +25,7 @@ El parche ACP2E-3838 corrige el problema en el que los errores CORS de [!DNL Pag
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.4-p9 - 2.4.4-p12, 2.4.5-p8 - 2.4.5-p11, 2.4.6-p6 - 2.4.6-p9, 2.4.7 - 2.4.7-p4
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -57,7 +54,7 @@ El contenido de la página se debe guardar correctamente sin errores.
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool].
-* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
+* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
 
 ## Lectura relacionada
 

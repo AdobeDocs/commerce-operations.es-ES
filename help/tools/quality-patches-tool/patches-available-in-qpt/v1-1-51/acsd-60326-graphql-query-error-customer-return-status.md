@@ -26,9 +26,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '494'
+source-wordcount: '435'
 ht-degree: 0%
 ---
 # ACSD-60326: la consulta de GraphQL sobre el estado del cliente [!UICONTROL Returns] genera un error
@@ -45,9 +46,7 @@ El parche ACSD-60326 corrige el problema en el que se produce un error en la con
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.4 - 2.4.7-p2
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -64,9 +63,9 @@ La consulta de GraphQL sobre el estado del cliente [!UICONTROL Returns] genera u
    * *WSH12-32-Púrpura*
    * *WSH12-32-Green*
 1. Crear un *[!UICONTROL Invoice]* y *[!UICONTROL Shipment]* para este pedido.
-1. Seleccione **[!UICONTROL Create Returns]**.
+1. Select **[!UICONTROL Create Returns]**.
 1. Vaya a **[!UICONTROL Return Items]** > **[!UICONTROL Add Items]** y:
-   * Seleccione *WSH12-32-Red* y *WSH12-32-Purple*
+   * Select *WSH12-32-Red* y *WSH12-32-Purple*
    * Haga clic **[!UICONTROL Add Selected Products to returns]**:
      * Conjunto **[!UICONTROL Requested]** = *1*
      * Establecer **[!UICONTROL Return Reason]** en *Fuera de servicio*
@@ -165,7 +164,7 @@ La consulta devuelve un error interno del servidor:
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool].
-* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
+* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
 
 ## Lectura relacionada
 
@@ -174,4 +173,4 @@ Para obtener más información sobre [!DNL Quality Patches Tool], consulte:
 * [[!DNL Quality Patches Tool] publicado: nueva herramienta para autodistribuir parches de calidad](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) en la base de conocimiento de soporte.
 * [Compruebe si el parche está disponible para su problema de Adobe Commerce usando [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) en la guía [!UICONTROL Quality Patches Tool].
 
-Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es) en la guía [!DNL Quality Patches Tool].
+Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) en la guía [!DNL Quality Patches Tool].

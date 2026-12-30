@@ -20,9 +20,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '424'
+source-wordcount: '365'
 ht-degree: 0%
 ---
 # ACSD-48164: el administrador restringido no puede guardar el valor de nivel de sitio web
@@ -39,9 +40,7 @@ El parche ACSD-48164 corrige el problema en el que un administrador restringido 
 
 * Adobe Commerce (todos los métodos de implementación) 2.3.7 - 2.4.6
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -54,7 +53,7 @@ El administrador restringido no puede guardar un valor de nivel de sitio web.
 
    * Vaya a **[!UICONTROL Role Resources]** > **[!UICONTROL Role Scopes]**, seleccione el nuevo sitio web y asigne este rol a cualquier usuario administrador.
 
-1. Seleccione cualquier producto y asigne solo el nuevo sitio web. No seleccione el sitio web predeterminado.
+1. Select cualquier producto y asigne solo el nuevo sitio web. No seleccione el sitio web predeterminado.
 1. Inicie sesión como el usuario administrador asignado en el paso dos y edite el producto en el ámbito **[!UICONTROL All Store View]** cambiando cualquier atributo de nivel de sitio web como *[!UICONTROL Status]*, *[!UICONTROL Tax Class]* y establezca el producto como nuevo.
 1. Guarde el producto.
 
@@ -71,7 +70,7 @@ Aparece el mensaje de éxito que indica que se ha guardado el producto, pero los
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool].
-* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
+* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
 
 ## Lectura relacionada
 
@@ -81,4 +80,4 @@ Para obtener más información sobre [!DNL Quality Patches Tool], consulte:
 * [Compruebe si el parche está disponible para su problema de Adobe Commerce usando [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) en la guía [!UICONTROL Quality Patches Tool].
 
 
-Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es) en la guía [!DNL Quality Patches Tool].
+Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) en la guía [!DNL Quality Patches Tool].

@@ -22,14 +22,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '361'
+source-wordcount: '302'
 ht-degree: 0%
 ---
-# ACSD-47444: error _[!UICONTROL Trying to access array offset on value of type bool]_&#x200B;al acceder a determinadas rutas de categoría no existentes para productos conocidos en PHP 7.4
+# ACSD-47444: error _[!UICONTROL Trying to access array offset on value of type bool]_al acceder a determinadas rutas de categoría no existentes para productos conocidos en PHP 7.4
 
-El parche ACSD-47444 resuelve el problema en el que se ve un error de _[!UICONTROL Trying to access array offset on value of type bool]_&#x200B;al acceder a ciertas rutas de categoría no existentes para productos conocidos en PHP 7.4. Esta revisión está disponible cuando está instalado [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.22.
+El parche ACSD-47444 resuelve el problema en el que se ve un error de _[!UICONTROL Trying to access array offset on value of type bool]_al acceder a ciertas rutas de categoría no existentes para productos conocidos en PHP 7.4. Esta revisión está disponible cuando está instalado [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.22.
 
 ## Productos y versiones afectados
 
@@ -39,13 +40,11 @@ El parche ACSD-47444 resuelve el problema en el que se ve un error de _[!UICONTR
 **Compatible con versiones de Adobe Commerce:**
 * Adobe Commerce (todos los métodos de implementación) 2.4.0 - 2.4.2-p2
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
-Experimenta el siguiente error: _[!UICONTROL Trying to access array offset on value of type bool]_&#x200B;al acceder a ciertas rutas de categoría no existentes para productos conocidos, en PHP 7.4.
+Experimenta el siguiente error: _[!UICONTROL Trying to access array offset on value of type bool]_al acceder a ciertas rutas de categoría no existentes para productos conocidos, en PHP 7.4.
 
 <u>Requisitos previos</u>:
 
@@ -72,7 +71,7 @@ _[!UICONTROL Notice: Trying to access array offset on value of type bool in /app
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool].
-* Adobe Commerce en la infraestructura en la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en nuestra documentación para desarrolladores.
+* Adobe Commerce en la infraestructura en la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en nuestra documentación para desarrolladores.
 
 ## Lectura relacionada
 
@@ -82,4 +81,4 @@ Para obtener más información sobre [!DNL Quality Patches Tool], consulte:
 * [Compruebe si el parche está disponible para su problema de Adobe Commerce usando [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) en la guía [!UICONTROL Quality Patches Tool].
 
 
-Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es) en la guía [!DNL Quality Patches Tool].
+Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) en la guía [!DNL Quality Patches Tool].

@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '483'
+source-wordcount: '424'
 ht-degree: 0%
 ---
 # ACSD-55241: los atributos **Used** y **Times Used** muestran valores incorrectos para los cupones generados
@@ -38,9 +39,7 @@ El parche ACSD-55241 corrige el problema en el que los atributos **Used** y **Ti
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.2 - 2.4.6-p3
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -51,14 +50,14 @@ Los atributos **Usados** y **Veces usados** muestran valores incorrectos para lo
 1. Cree **[!UICONTROL Cart Price Rules]** a partir de **[!UICONTROL Admin]** > **[!UICONTROL Marketing]** > **[!UICONTROL Promotion]** y agregue cualquier condición que coincida al realizar un pedido (Ejemplo: subtotal mayor que *5$*)
 
    * Aplicar cualquier descuento.
-   * Seleccione **[!UICONTROL Auto Coupon]**.
+   * Select **[!UICONTROL Auto Coupon]**.
    * Generará algunos Códigos de cupón a partir de **Administrar Códigos de cupón**.
    * Reindexe y limpie la caché.
 
 1. Cree un **[!UICONTROL customer account]** e inicie sesión en el front-end.
 1. Agregue un producto con más de *2* cantidades en el carro y aplique un cupón.
 1. Haga clic en **[!UICONTROL Check Out with Multiple Addresses]**.
-1. Seleccione una dirección distinta para cada cantidad, realice el pedido y complete el proceso de cierre de compra.
+1. Select proporciona una dirección diferente para cada cantidad, realiza el pedido y completa el proceso de cierre de compra.
 1. Observe el total del pedido del administrador y vea el descuento aplicado.
 1. Realice otro pedido con otro cupón.
 1. Ejecute el comando `php81 bin/Magento queue:consumers: start sales.rule.update.coupon.usage &` para actualizar el uso del código de cupón.
@@ -76,7 +75,7 @@ El recuento de código de cupón utilizado no se actualiza en la columna **Tiemp
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool].
-* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
+* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
 
 ## Lectura relacionada
 
@@ -86,4 +85,4 @@ Para obtener más información sobre [!DNL Quality Patches Tool], consulte:
 * [Compruebe si el parche está disponible para su problema de Adobe Commerce usando [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) en la guía [!UICONTROL Quality Patches Tool].
 
 
-Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es) en la guía [!DNL Quality Patches Tool].
+Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) en la guía [!DNL Quality Patches Tool].

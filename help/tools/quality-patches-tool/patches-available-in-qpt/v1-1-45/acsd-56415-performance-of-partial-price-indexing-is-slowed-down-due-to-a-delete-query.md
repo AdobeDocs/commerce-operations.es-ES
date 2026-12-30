@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '414'
+source-wordcount: '355'
 ht-degree: 0%
 ---
 # ACSD-56415: el rendimiento de [!UICONTROL Partial Price Indexing] se ha ralentizado debido a la consulta `DELETE`
@@ -38,9 +39,7 @@ El parche ACSD-56415 corrige el problema en el que el rendimiento de [!UICONTROL
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.5 - 2.4.6-p3
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -53,15 +52,15 @@ El rendimiento de [!UICONTROL Partial Price Indexing] se ve ralentizado debido a
 1. Crear *10 grupos de clientes*.
 1. Ejecute la siguiente consulta para agregar productos a la tabla `_cl`:
 
-   &grave;&grave;
+   ``
     insert into catalog_product_price_cl (entity_id) select entity_id from catalog_product_entity
- &grave;&grave;
+ ``
 
 1. Ejecute el siguiente comando para almacenar en déclencheur el proceso de indexación de precios parcial:
 
-   &grave;&grave;
+   ``
     bin/magento cron:run --group=index --bootstrap=standaloneProcessStarted=1
- &grave;&grave;
+ ``
 
 <u>Resultados esperados</u>:
 
@@ -76,7 +75,7 @@ La consulta SQL DELETE `main_table` FROM `catalog_product_index_price` se ejecut
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool]
-* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube
+* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube
 
 ## Lectura relacionada
 
@@ -84,4 +83,4 @@ Para aplicar parches individuales, utilice los siguientes vínculos según el m�
 * [Compruebe si el parche está disponible para su problema de Adobe Commerce usando [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) en la guía [!UICONTROL Quality Patches Tool]
 * [Prácticas recomendadas para modificar tablas de base de datos](/help/implementation-playbook/best-practices/development/modifying-core-and-third-party-tables.md#why-adobe-recommends-avoiding-modifications) en el libro de estrategias de implementación de Commerce
 
-Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es) en la guía [!DNL Quality Patches Tool].
+Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) en la guía [!DNL Quality Patches Tool].
