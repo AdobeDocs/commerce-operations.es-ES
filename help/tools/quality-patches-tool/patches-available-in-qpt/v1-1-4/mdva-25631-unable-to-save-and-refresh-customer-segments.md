@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-25631: No se pueden guardar y actualizar los segmentos del cliente'
-description: El parche MDVA-25631 resuelve el problema en el que los usuarios no pueden guardar y actualizar segmentos de clientes que contienen un gran número de clientes. Este parche está disponible cuando está instalada la [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.4. El ID del parche es MDVA-25631. Tenga en cuenta que el problema se solucionó en Adobe Commerce 2.4.2.
+description: El parche MDVA-25631 resuelve el problema en el que los usuarios no pueden guardar y actualizar segmentos de clientes que contienen un gran número de clientes. Este parche está disponible cuando está instalada la [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/es/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.4. El ID del parche es MDVA-25631. Tenga en cuenta que el problema se solucionó en Adobe Commerce 2.4.2.
 feature: Customer Service
 role: Admin
 exl-id: 3cf40538-822a-4d3e-b8fa-20f9ef9228ae
