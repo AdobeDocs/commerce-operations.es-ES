@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '421'
+source-wordcount: '362'
 ht-degree: 0%
 ---
 # ACSD-48313: la columna **[!UICONTROL configurable_variations]** no se analiza si el valor del atributo contiene una coma
@@ -36,9 +37,7 @@ El parche ACSD-48313 resuelve el problema en el que la columna **[!UICONTROL con
 **Compatible con versiones de Adobe Commerce:**
 * Adobe Commerce (todos los métodos de implementación) 2.4.0 - 2.4.4-p5
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -53,7 +52,7 @@ Después de exportar productos configurables, el archivo resultante no se puede 
    * 15,5 cm.
 1. **[!UICONTROL Advanced Attribute Properties]** - Ámbito: _Global_.
 1. Cree un nuevo producto configurable con la funcionalidad Crear configuraciones.
-1. Seleccione el atributo _Size_ anterior y las dos opciones que incluyen la coma.
+1. Select usa el atributo _Size_ anterior y las dos opciones que incluyen la coma.
 1. Vaya a **[!UICONTROL System]** > **[!UICONTROL Data Transfer]** > **[!UICONTROL Export]** y cree una nueva exportación de productos (ejecute el cron para almacenar en déclencheur la generación del archivo CSV).
 1. Vaya a **[!UICONTROL System]** > **[!UICONTROL Data Transfer]** > **[!UICONTROL Import]** e intente volver a importar el mismo archivo CSV creado anteriormente.
 

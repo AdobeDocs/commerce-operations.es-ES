@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '369'
+source-wordcount: '310'
 ht-degree: 0%
 ---
 # ACSD-47107: la regla de precio de catálogo se aplica a las opciones personalizadas
@@ -40,9 +41,7 @@ El parche ACSD-47107 corrige el problema en el que la regla de precio de catálo
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.2 - 2.4.4-p2
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -52,7 +51,7 @@ La regla de precio de catálogo se aplica a las opciones personalizadas.
 
 1. Cree una regla de precios de catálogo.
 1. Configúrelo en *Aplicar como porcentaje del precio original* y agregue un descuento del 10%.
-1. Seleccione cualquier producto.
+1. Select cualquier producto.
 1. Cree algunas opciones personalizadas.
 1. Comprueba el precio en el front-end.
 

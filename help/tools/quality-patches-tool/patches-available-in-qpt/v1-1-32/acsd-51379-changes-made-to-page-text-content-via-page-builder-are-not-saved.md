@@ -1,17 +1,16 @@
 ---
-title: 'ACSD-51379: los cambios realizados en el contenido de texto de la página mediante  [!DNL Page Builder] no se guardan'
-description: Aplique el parche ACSD-51379 para corregir el problema de Adobe Commerce en el que los cambios realizados en el contenido de texto de una página mediante  [!DNL Page Builder]  no se guardan.
+title: 'ACSD-51379: los cambios realizados en el contenido de texto de la página mediante [!DNL Page Builder] no se guardan'
+description: Aplique el parche ACSD-51379 para corregir el problema de Adobe Commerce en el que los cambios realizados en el contenido de texto de una página a través de [!DNL Page Builder] no se guardan.
 feature: Page Builder, Page Content
 role: Admin
 exl-id: 03fc2865-04b6-4330-b80c-8d694baa8c88
 type: Troubleshooting
-source-git-commit: 14c28ca8eec3348b2289b0fce2f30b563c7debe0
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '413'
+source-wordcount: '356'
 ht-degree: 0%
-
 ---
-
 # ACSD-51379: los cambios realizados en el contenido de texto de la página mediante [!DNL Page Builder] no se guardan
 
 La revisión ACSD-51379 corrige el problema en el cual los cambios realizados en el contenido de texto de una página a través de [!DNL Page Builder] no se guardan. Esta revisión está disponible cuando está instalado [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.32. El ID del parche es ACSD-51379. Tenga en cuenta que el problema está programado para solucionarse en Adobe Commerce 2.4.7.
@@ -26,9 +25,7 @@ La revisión ACSD-51379 corrige el problema en el cual los cambios realizados en
 
 * Adobe Commerce (todos los métodos de implementación) 2.3.7 - 2.4.6-p1
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 

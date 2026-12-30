@@ -5,13 +5,12 @@ feature: Page Builder
 role: Admin, Developer
 exl-id: 48a7fc36-e98a-4a4e-bed3-248d7d73f6cb
 type: Troubleshooting
-source-git-commit: 14c28ca8eec3348b2289b0fce2f30b563c7debe0
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '382'
+source-wordcount: '323'
 ht-degree: 0%
-
 ---
-
 # ACSD-52041: El procesamiento de Page Builder no libera bloqueos
 
 El parche ACSD-52041 corrige el problema en el que Page Builder se procesa durante cinco segundos sin liberar bloqueos. Esta revisión está disponible cuando está instalado [!DNL Quality Patches Tool (QPT)] 1.1.48. El ID del parche es ACSD-52041-v2. Tenga en cuenta que el problema está programado para solucionarse en Adobe Commerce 2.4.7.
@@ -28,9 +27,7 @@ El parche ACSD-52041 corrige el problema en el que Page Builder se procesa duran
 
 
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 
 ## Problema
@@ -67,4 +64,4 @@ Para obtener más información sobre [!DNL Quality Patches Tool], consulte:
 * [Compruebe si el parche está disponible para su problema de Adobe Commerce usando [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) en la guía [!UICONTROL Quality Patches Tool].
 
 
-Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es) en la guía [!DNL Quality Patches Tool].
+Para obtener información sobre otros parches disponibles en QPT, consulte [[!DNL Quality Patches Tool]: Buscar parches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) en la guía [!DNL Quality Patches Tool].

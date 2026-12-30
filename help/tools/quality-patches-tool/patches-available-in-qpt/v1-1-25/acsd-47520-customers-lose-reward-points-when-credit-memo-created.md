@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '435'
+source-wordcount: '376'
 ht-degree: 0%
 ---
 # ACSD-47520: los clientes pierden puntos de recompensa cuando se crea una nota de crédito
@@ -45,9 +46,7 @@ El parche ACSD-47520 corrige el problema en el que los clientes pierden puntos d
 **Compatible con versiones de Adobe Commerce:**
 * Adobe Commerce (todos los métodos de implementación) 2.4.0 - 2.4.5-p4
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -65,8 +64,8 @@ Los clientes pierden puntos de recompensa al crear una nota de crédito.
 1. Vaya a Administración > **[!UICONTROL Store]** > **[!UICONTROL Other Settings]** > **[!UICONTROL Reward Exchange Rates]** y haga clic en **[!UICONTROL Add New Rate]**.
 1. Añada una nueva tasa (1:1) y vacíe la caché.
 1. Cree un cliente y añada 10 puntos de recompensa a esta cuenta.
-1. Vaya a Administración > **[!UICONTROL Sales]** > **[!UICONTROL Orders]** > **[!UICONTROL Create New Order]** > Seleccione el cliente creado en el paso anterior.
-1. Seleccione cualquier producto cuyo precio sea mayor que los puntos de recompensa.
+1. Vaya a Admin > **[!UICONTROL Sales]** > **[!UICONTROL Orders]** > **[!UICONTROL Create New Order]** > Select que el cliente creó en el paso anterior.
+1. Select cualquier producto cuyo precio sea mayor que los puntos de recompensa.
 1. Realice un pedido a través de cualquier método de pago y los puntos de recompensa.
 1. Cree una factura para el pedido.
 1. Crear una nota de crédito, pero no reembolsar los puntos de recompensa.

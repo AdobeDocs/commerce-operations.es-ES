@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-41046: No se pueden asignar productos simples con opciones personalizadas'
-description: El parche MDVA-41046 resuelve el problema en el que los productos simples con opciones personalizadas no están disponibles para asignarlos a productos configurables o agrupados. Este parche está disponible cuando está instalada la [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/es/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.5. El ID del parche es MDVA-41046. Tenga en cuenta que el problema está programado para solucionarse en Adobe Commerce 2.4.4.
+description: El parche MDVA-41046 resuelve el problema en el que los productos simples con opciones personalizadas no están disponibles para asignarlos a productos configurables o agrupados. Este parche está disponible cuando está instalada la [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.5. El ID del parche es MDVA-41046. Tenga en cuenta que el problema está programado para solucionarse en Adobe Commerce 2.4.4.
 feature: Products
 role: Developer
 exl-id: 7fd7a9db-f834-4aea-a9d7-6e9535c037c8
@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '508'
+source-wordcount: '453'
 ht-degree: 0%
 ---
 # MDVA-41046: No se pueden asignar productos simples con opciones personalizadas
@@ -36,9 +37,7 @@ El parche MDVA-41046 resuelve el problema en el que los productos simples con op
 
 * Adobe Commerce (todos los métodos de implementación) 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de la herramienta Parches de Calidad. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -51,7 +50,7 @@ Los productos simples con opciones personalizadas no están disponibles para asi
 1. Guarde el producto simple.
 1. Ahora vaya a la página Crear producto configurable.
 1. Pase por el asistente &quot;Crear configuración&quot; y asegúrese de seleccionar *Amarillo* como color de atributo.
-1. Sin guardar el producto configurable, seleccione la opción &quot;Elegir producto diferente&quot; en la lista desplegable Seleccionar.
+1. Sin guardar el producto configurable, seleccione la opción &quot;Elegir producto diferente&quot; en la lista desplegable de Select.
 1. Se abrirá una cuadrícula de producto filtrada por el atributo de color amarillo. Ahora seleccione el producto simple que se creó anteriormente con opciones personalizables.
 1. Guarde el producto configurable.
 
@@ -68,7 +67,7 @@ La sección de configuración está vacía.
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool].
-* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
+* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
 
 ## Lectura relacionada
 

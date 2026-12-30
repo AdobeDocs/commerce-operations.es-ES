@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '389'
+source-wordcount: '330'
 ht-degree: 0%
 ---
 # ACSD-46770: el correo electrónico de confirmación de pedido se envía incluso cuando **[!UICONTROL Email Order Confirmation]** está desmarcado
@@ -38,9 +39,7 @@ El parche ACSD-46770 corrige el problema en el cual los pedidos se pueden realiz
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.0 - 2.4.5-p1
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -50,7 +49,7 @@ Se envía un correo electrónico de confirmación de pedido aunque **[!UICONTROL
 
 1. Cree una cuenta de cliente.
 1. Vaya a **[!UICONTROL Sales]** > **[!UICONTROL Order]** y haga clic en **[!UICONTROL Create New Order]**.
-1. Seleccione el cliente, añada los productos al pedido, rellene la dirección y seleccione los métodos de envío y pago.
+1. Select al cliente, añadir los productos al pedido, rellenar la dirección y seleccionar los métodos de envío y pago.
 1. Antes de enviar el pedido, anule la selección de la casilla **[!UICONTROL Email Order confirmation]**.
 1. Haga clic en **[!UICONTROL Submit Order]** para crear el pedido.
 

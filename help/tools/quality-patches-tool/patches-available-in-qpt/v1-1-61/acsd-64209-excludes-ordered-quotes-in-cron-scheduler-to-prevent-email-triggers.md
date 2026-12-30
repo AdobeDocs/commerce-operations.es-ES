@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4a03af2383a03584c88feb83e7ad726a42cab2d6
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '434'
+source-wordcount: '375'
 ht-degree: 0%
 ---
 # ACSD-64209: el programador Cron recupera las ofertas negociables sin excluir las [!UICONTROL Ordered]
@@ -43,9 +44,7 @@ El parche ACSD-64209 corrige el problema en el que el programador cron recupera 
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.4 - 2.4.7-p4
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -60,9 +59,9 @@ El programador cron recupera todas las ofertas negociables sin excluir las que t
 1. Añadir un producto al carro de compras.
 1. Solicite un presupuesto.
 1. En la barra lateral *Admin*, vaya a **[!UICONTROL Sales]** > **[!UICONTROL Quotes]**.
-1. Seleccione la oferta creada y haga clic en **[!UICONTROL Send]** para devolver la oferta al comprador.
+1. Select la oferta creada y pulsa **[!UICONTROL Send]** para devolverle la oferta al comprador.
 1. Inicie sesión como administrador de la empresa en la tienda.
-1. Seleccione la oferta y haga clic en **[!UICONTROL Proceed to checkout]** para completar la compra.
+1. Select la cotización y haga clic **[!UICONTROL Proceed to checkout]** para completar la compra.
 1. Compruebe que el estado de la oferta sea **[!UICONTROL Ordered]** y que no haya más acciones posibles en la tienda.
 1. Déclencheur el trabajo cron de `negotiable_quote_send_emails`.
 
@@ -80,7 +79,7 @@ Se envía un correo electrónico *La cotización caduca pronto*.
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool].
-* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
+* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
 
 ## Lectura relacionada
 

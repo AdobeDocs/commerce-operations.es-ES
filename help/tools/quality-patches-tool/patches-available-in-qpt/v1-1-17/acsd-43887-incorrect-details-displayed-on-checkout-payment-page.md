@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '644'
+source-wordcount: '589'
 ht-degree: 0%
 ---
 # ACSD-43887: detalles incorrectos mostrados en la página de pago del cierre de compra
@@ -47,9 +48,7 @@ El parche ACSD-43887 corrige el problema en el que se muestran detalles incorrec
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.2 - 2.4.4
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de la herramienta Parches de Calidad. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -77,7 +76,7 @@ Los detalles incorrectos se muestran en la página de pago de cierre de compra c
 
 1. Cierre la sesión e inicie sesión con la cuenta &quot;Usuario predeterminado&quot;.
 1. Añada el producto virtual creado en el paso uno al carro de compras y continúe con el cierre de compra.
-1. Selecciona PayPal Express como forma de pago y pulsa **Realizar pedido**.
+1. Select PayPal Express como forma de pago y haz clic en **Realizar pedido**.
 1. Cierre la sesión e inicie sesión con la cuenta de administrador de la empresa.
 1. Vaya a **Mis pedidos de compra** y desde **Pedidos de compra de la compañía**, haga clic en **Ver** para el pedido creado en el paso nueve.
 1. Apruebe el pedido de compra. El estado del pedido de compra debe ser &quot;Aprobado: Pago pendiente&quot;.

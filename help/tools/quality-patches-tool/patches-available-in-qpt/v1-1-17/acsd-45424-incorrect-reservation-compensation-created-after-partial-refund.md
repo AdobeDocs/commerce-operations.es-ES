@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '599'
+source-wordcount: '544'
 ht-degree: 0%
 ---
 # ACSD-45424: Compensación de reserva incorrecta creada tras un reembolso parcial
@@ -36,9 +37,7 @@ El parche ACSD-45424 corrige el problema en el que se crea una compensación de 
 
 * Adobe Commerce (todos los métodos de implementación) 2.3.4 - 2.4.4
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de la herramienta Parches de Calidad. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -57,7 +56,7 @@ Se crea una compensación de reserva incorrecta después de un reembolso parcial
    * origen2 - 10
    * origen3 - 0
 1. Añada el producto simple al carro de compras desde el front-end y continúe con el formulario de envío.
-1. Seleccione &quot;source1&quot; como ubicación de envío.
+1. Select &quot;source1&quot; como ubicación de envío.
 1. Complete el orden y ejecute la siguiente consulta en la base de datos:
 
    ```sql

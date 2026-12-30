@@ -14,9 +14,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '387'
+source-wordcount: '326'
 ht-degree: 0%
 ---
 # ACSD-51240: falta el archivo cargado al registrarse a través del formulario de registro de la empresa
@@ -37,9 +38,7 @@ El parche ACSD-51240 corrige el problema en el que el archivo cargado no se encu
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.4 &lt; 2.4.6-p1
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Tenga en cuenta que el problema está programado para solucionarse en Adobe Commerce 2.4.7.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 

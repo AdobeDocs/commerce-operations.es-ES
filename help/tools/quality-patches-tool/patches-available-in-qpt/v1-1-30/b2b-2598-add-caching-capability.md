@@ -41,8 +41,8 @@ topic_v2:
 industry_v2:
   - id: aad1e361-483a-40cf-9a88-144325515074
     internal-label: Retail
-last-update: 2026-12-18
-source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
 source-wordcount: '363'
 ht-degree: 0%

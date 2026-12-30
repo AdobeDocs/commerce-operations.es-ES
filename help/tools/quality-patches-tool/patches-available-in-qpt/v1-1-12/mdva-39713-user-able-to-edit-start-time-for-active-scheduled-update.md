@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '503'
+source-wordcount: '448'
 ht-degree: 0%
 ---
 # MDVA-39713: el usuario puede editar la hora de inicio de la actualización programada activa
@@ -36,9 +37,7 @@ El parche de MDVA-39713 soluciona el problema en el que un usuario puede editar 
 
 * Adobe Commerce (todos los métodos de implementación) 2.3.0 - 2.3.6
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de la herramienta Parches de Calidad. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -47,7 +46,7 @@ El usuario puede editar la hora de inicio de una actualización programada activ
 <u>Pasos a seguir</u>:
 
 1. Cree nuevas páginas de CMS.
-1. Seleccione **Programar nueva actualización** y establezca la **fecha de inicio** en el minuto actual +1.
+1. Select **Programar nueva actualización** y establecer la **fecha de inicio** en el minuto actual +1.
 1. Active la Actualización programada ejecutando el comando `bin/magento cron:run --group=staging` en el entorno local. Espere unos minutos y compruebe si la programación está activa.
 1. Una vez activada la programación, actualice la página.
 1. Haga clic en **Ver/Editar** en la sección Cambios programados.

@@ -1,17 +1,16 @@
 ---
-title: 'ACSD-48857: no se pueden guardar los cambios después de editar con  [!DNL Page Builder]'
-description: Aplique el parche ACSD-48857 para corregir el problema de Adobe Commerce en el que el usuario no puede guardar los cambios después de editar con  [!DNL Page Builder].
+title: 'ACSD-48857: no se pueden guardar los cambios después de editarlos con [!DNL Page Builder]'
+description: Aplique el parche ACSD-48857 para corregir el problema de Adobe Commerce en el que el usuario no puede guardar los cambios después de editar con [!DNL Page Builder].
 feature: Admin Workspace, CMS, Page Builder
 role: Admin
 exl-id: b03cd597-8fef-4528-9699-793dc61d34da
 type: Troubleshooting
-source-git-commit: 14c28ca8eec3348b2289b0fce2f30b563c7debe0
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '380'
+source-wordcount: '321'
 ht-degree: 0%
-
 ---
-
 # ACSD-48857: no se pueden guardar los cambios después de editarlos con [!DNL Page Builder]
 
 La revisión ACSD-48857 corrige el problema en el cual el usuario no puede guardar los cambios después de editarlos con [!DNL Page Builder]. Esta revisión está disponible cuando está instalado [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.28. El ID del parche es ACSD-48857. Tenga en cuenta que el problema está programado para solucionarse en Adobe Commerce 2.4.7.
@@ -26,9 +25,7 @@ La revisión ACSD-48857 corrige el problema en el cual el usuario no puede guard
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.3 - 2.4.6
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 

@@ -1,17 +1,16 @@
 ---
-title: 'ACSD-49628:  [!DNL Page Builder] Los errores de CORS impiden el guardado del producto'
-description: Aplique el parche ACSD-49628 para corregir el problema de Adobe Commerce donde los errores  [!DNL Page Builder] CORS impiden el guardado del producto.
+title: 'ACSD-49628: [!DNL Page Builder] errores CORS impiden el guardado del producto'
+description: Aplique el parche ACSD-49628 para corregir el problema de Adobe Commerce en el que los errores CORS de [!DNL Page Builder] impiden el guardado del producto.
 feature: Categories, Page Builder, Products
 role: Admin
 exl-id: 5bceddfa-5fbf-4ebe-a233-de7720764849
 type: Troubleshooting
-source-git-commit: 14c28ca8eec3348b2289b0fce2f30b563c7debe0
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '396'
+source-wordcount: '338'
 ht-degree: 3%
-
 ---
-
 # ACSD-49628: [!DNL Page Builder] errores CORS impiden el guardado del producto
 
 La revisión ACSD-49628 corrige el problema en el cual [!DNL Page Builder] errores CORS impiden que un administrador guarde un producto. Esta revisión está disponible cuando está instalado [!DNL Quality Patches Tool (QPT)] 1.1.32. El ID del parche es ACSD-49628. Tenga en cuenta que el problema está programado para solucionarse en Adobe Commerce 2.4.7.
@@ -26,9 +25,7 @@ La revisión ACSD-49628 corrige el problema en el cual [!DNL Page Builder] error
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.2 - 2.4.6
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 

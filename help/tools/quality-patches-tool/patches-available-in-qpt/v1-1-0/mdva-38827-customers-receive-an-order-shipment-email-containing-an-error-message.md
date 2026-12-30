@@ -23,9 +23,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '568'
+source-wordcount: '513'
 ht-degree: 0%
 ---
 # MDVA-38827: Los clientes reciben un error de envío de pedidos por correo electrónico
@@ -42,9 +43,7 @@ Adobe Commerce en infraestructura en la nube 2.4.2-p1
 
 Adobe Commerce (todos los métodos de implementación) 2.3.3-p1 - 2.4.2-p1
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de la herramienta Parches de Calidad. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -53,12 +52,12 @@ Cuando se selecciona la opción Notificar a los clientes por correo electrónico
 <u>Pasos a seguir</u>:
 
 1. Vaya a **Marketing** > **Comunicaciones** > **Plantillas de correo electrónico** y seleccione **Agregar nueva plantilla**.
-   * Seleccione **Ventas de Magento** > **Nuevo envío**.
+   * Select **Ventas de Magento** > **Nuevo envío**.
    * Haz clic en **Cargar plantilla**.
    * Agregue un nombre de plantilla (por ejemplo, Plantilla de envíos principal) y haga clic en **Guardar**.
 1. Vaya a **Tienda** > Configuración > **Configuración** > **Ventas** > **Correo electrónico de ventas**:
    * Habilitar **comentarios de envío**.
-   * Seleccione **Plantilla de envío principal** (consulte la parte &quot;Agregar un nombre de plantilla&quot; del Paso 1) en Plantilla de correo electrónico de comentario de envío y Plantilla de correo electrónico de comentario de envío para invitado.
+   * Select **Plantilla de envíos principal** (consulte la parte &quot;Agregar un nombre de plantilla&quot; del Paso 1) en Plantilla de correo electrónico de comentarios de envío y Plantilla de correo electrónico de comentarios de envío para invitados.
 1. Haga un pedido. Vaya al panel de administración > **Ventas** > **Pedido**, haga clic en **Ver** y envíe el pedido.
 1. El estado del pedido cambiará de Pendiente a Procesamiento.
 1. Haga clic en **Envíos** en el menú de la barra lateral izquierda y, a continuación, haga clic en **Ver** para ver el pedido.

@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '401'
+source-wordcount: '342'
 ht-degree: 0%
 ---
 # ACSD-62146: la dirección de facturación seleccionada desaparece en la página de pago de pago
@@ -40,9 +41,7 @@ El parche ACSD-62146 corrige el problema en el que la dirección de facturación
 
 * Adobe Commerce (todos los métodos de implementación) 2.4.7 - 2.4.7-p6
 
->[!NOTE]
->
->El parche podría ser aplicable a otras versiones con las nuevas versiones de [!DNL Quality Patches Tool]. Para comprobar si el parche es compatible con su versión de Adobe Commerce, actualice el paquete `magento/quality-patches` a la última versión y compruebe la compatibilidad en la página [[!DNL Quality Patches Tool]: buscar parches &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=es). Utilice el ID de parche como palabra clave de búsqueda para localizar el parche.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -55,7 +54,7 @@ La dirección de facturación seleccionada desaparece en la página de pago de c
 1. Cree un cliente de y añada dos direcciones diferentes.
 1. Añada un producto al carro de compras y continúe con el cierre de compra.
 1. Haga clic en **[!UICONTROL Change Address]** y utilice la ventana emergente para cambiar la dirección.
-1. Seleccione Dirección 2 como dirección de envío.
+1. Dirección 2 de Select como dirección de envío.
 1. Haga clic en **[!UICONTROL Next]** para continuar con el paso de pago.
 1. Verifique que la dirección de facturación y envío sea la misma.
 1. Actualiza la página sin realizar el pago.
@@ -73,7 +72,7 @@ La dirección de facturación predeterminada y la dirección de envío seleccion
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool].
-* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
+* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
 
 ## Lectura relacionada
 
