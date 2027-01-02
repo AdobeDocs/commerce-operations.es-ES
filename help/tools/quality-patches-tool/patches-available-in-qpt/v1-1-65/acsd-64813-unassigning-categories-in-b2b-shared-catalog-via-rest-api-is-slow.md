@@ -60,7 +60,7 @@ La desasignación de categorías en un catálogo compartido de [!DNL B2B] median
 
 1. Habilitar **[!UICONTROL B2B]**, **[!UICONTROL Company]** y **[!UICONTROL Shared Catalog]**.
 1. Genere 30.000 productos activos en stock.
-1. Cree un [catálogo compartido personalizado](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls) y asígnele todos los productos.
+1. Cree un [catálogo compartido personalizado](https://experienceleague.adobe.com/es/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls) y asígnele todos los productos.
 1. Cree una nueva categoría en la categoría raíz predeterminada y asígnele algunos productos.
 1. Use el token de administración para llamar al extremo de la API REST `rest/all/V1/sharedCatalog/<shared_catalog_id>/assignCategories` con el nuevo ID de categoría.
 
@@ -97,7 +97,7 @@ La ejecución tarda unos 30 minutos o provoca un error de tiempo de espera.
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool].
-* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
+* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
 
 ## Lectura relacionada
 

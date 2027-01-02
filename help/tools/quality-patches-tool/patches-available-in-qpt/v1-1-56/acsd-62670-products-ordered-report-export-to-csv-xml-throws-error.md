@@ -34,7 +34,7 @@ ht-degree: 0%
 ---
 # ACSD-62670: error al exportar *[!UICONTROL Ordered Products Report]* a CSV y XML
 
-La revisión ACSD-62670 corrige el problema en el cual la exportación de *[!UICONTROL Ordered Products Report]* a CSV y XML genera un error. Esta revisión está disponible cuando está instalado [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.56. El ID del parche es ACSD-62670. Tenga en cuenta que el problema está programado para solucionarse en Adobe Commerce 2.4.8.
+La revisión ACSD-62670 corrige el problema en el cual la exportación de *[!UICONTROL Ordered Products Report]* a CSV y XML genera un error. Esta revisión está disponible cuando está instalado [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=es) 1.1.56. El ID del parche es ACSD-62670. Tenga en cuenta que el problema está programado para solucionarse en Adobe Commerce 2.4.8.
 
 ## Productos y versiones afectados
 
@@ -70,7 +70,7 @@ La exportación de *[!UICONTROL Ordered Products Report]* genera el error 404.
 Para aplicar parches individuales, utilice los siguientes vínculos según el método de implementación:
 
 * Adobe Commerce o Magento Open Source local: [[!DNL Quality Patches Tool] > Uso](/help/tools/quality-patches-tool/usage.md) en la guía [!DNL Quality Patches Tool].
-* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
+* Adobe Commerce en la infraestructura de la nube: [Actualizaciones y parches > Aplicar parches](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) en la guía Commerce en la infraestructura de la nube.
 
 ## Lectura relacionada
 
