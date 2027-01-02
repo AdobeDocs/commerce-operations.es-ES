@@ -29,7 +29,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->Este parche ha quedado obsoleto debido a un conflicto con el parche de seguridad [APSB25-08](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-27149).
+>Este parche ha quedado obsoleto debido a un conflicto con el parche de seguridad [APSB25-08](https://experienceleague.adobe.com/es/docs/experience-cloud-kcs/kbarticles/ka-27149).
 
 El parche ACSD-52133 corrige el problema en el que una cuenta de cliente no se puede guardar después de una actualización. Esta revisión está disponible cuando está instalado [!DNL Quality Patches Tool (QPT)] 1.1.35. El ID del parche es ACSD-52133. Tenga en cuenta que el problema está programado para solucionarse en Adobe Commerce 2.4.7.
 
